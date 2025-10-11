@@ -1,50 +1,40 @@
 # Technical Specification
 
-## Technology Stack
+This document outlines the technical specifications of the hardware and software involved in the prototype implementation.
 
-- Installation Hardware - components that constitute the physical installation.
-	- ==display?==
-	- ==compute?==
-	- ==power, internet, enclosure / weather proofing?==
-- User hardware - devices users to interact with the installation.
-	- Mobile phone running Android or iOS from the last decade:
-		- With support for QR code scanning,
-		- And a WebRTC enabled web browser.
-- Software - components used for the software implementation.
-	- Inter-device connectivity will be provided via **WebRTC.**
-	- Web based interfaces for both the installation and interactivity:
-		- Components and state management using **React.**
-		- ==rendering - depends on the visual design?==
+## Installation
 
-### Installation Hardware
+The installation is responsible for rendering graphical output as vector lines for display using a laser projection. The graphical output is determined by textual content fetched from the web API.
 
-- Projection / screen?
-- Compute? Raspberry pi?
-- Power / internet / weather proofing?
+### Software
 
-### Application Framework
+#### Display / Projection
 
-The installation application and interactivity application will both utilise web technologies for their implementations. In both cases, interfaces with relatively complex state and components will be required. To facilitate state management and and modularisation through components, we will adopt the **React** (https://react.dev/) framework. React was selected due to the broad range of supporting libraries, extensive documentation available, and the existing experience our team has using it. 
+#### Backend Services
 
-#### Installation Specific
+### Hardware
 
-==What tech is used specifically for the installation application?=
+The physical installation has two major components: 
 
-#### Interactivity Specific
+A weatherproof compute module, such as a raspberry Pi, with an internet connection and power source. The compute module is responsible for loading data from the cloud service and rendering it into vector graphic output which is then used to drive the projector. 
 
-==What tech is used specifically for the interactivity application?=
+A galvanometer-based laser projection system with appropriately high scan angle and kilo points per second (kpps), and relatively low beam divergence. The scan angle would need be large enough to support projection on the bridge surfaces from the mounting location of the projector, and the kpps and beam divergence would need to be appropriate to support the level of detail required to project the styled text onto the bridge. 
 
-### Text and Graphics Rendering
+These components should be mounted high above the ground on the bridge structure to ensure they are protected from the elements (e.g., the site is a drainage way, which can flood during heavy rain) and from passers-by who may cause damage to the system. 
 
-https://fabricjs.com/
-https://threejs.org/
+## Editor
 
-### Device connectivity
+Mobile first web application for authoring text content.... 
 
-A connection has to be facilitated between the application running on the installation and the application running on devices of people who want to contribute. An ideal solution would provide a simple, widely supported, and low latency link. A few options have been investigated: HTTP requests, web sockets, and WebRTC.
+### Software
 
-HTTP provides a very simple request-response model of sending data to the installation, but would require a backend server, has higher latency compared to other options, and does not allow for simulations bi-directional communication. Web sockets upgrade the HTTP connection to allow for lower latency and simultaneous bi-directional communication. 
+- React
+- Vite
 
-WebRTC is a low latency and peer-to-peer communication standard which is widely supported across devices and browsers. The peer-to-peer nature allows for us to forego having a backend server, and to instead allow direct connections from peoples' devices to the installation.
+#### Backend Services
 
-Therefore, WebRTC has been selected since it best aligns with the requirements of: increased simplicity by removing the need for a backend, support for low latency for user input and feedback, broad device support. Specifically, we will utilise WebRTC via peer.js (https://github.com/peers/peerjs) since it provides an easy to user API on top of the standard WebRTC API, resulting in reduced and simplified implementation work. 
+Calls web API to post text content (stories)
+
+### Hardware
+
+Targets a broad range of mobile devices, requiring minimal system specifications, a web browser and cellular internet connection are the primary requirements 
