@@ -1,8 +1,10 @@
-Our project aims to investigate collaborative public art installations as a medium for supporting community narrative and awareness. We focus on designing a location specific experience to facilitate sharing of local stories and happenings. 
+**Creative Narratives** aims to investigate collaborative public art installations as a medium for supporting community narrative and awareness. We focus on designing a location specific experience to facilitate sharing of local stories and happenings. 
 
-The **Design for Location** framework has been used to establish guiding questions throughout our design process. 
+*The [Design for Location](https://designforlocation.org/) framework has been used to establish guiding questions throughout our design process.* 
 
 ## Research and Data Collection
+
+*This section focuses on establishing foundational aspects and considerations based on [Design for Location: laying the foundation](https://designforlocation.org/foundation.html).*
 
 - **Academic studies**: what does the literature say about the problem you are exploring;
 - Other published documents: statistics or reports that help map the domain;
@@ -12,7 +14,21 @@ The **Design for Location** framework has been used to establish guiding questio
 
 ## Requirements
 
+*This section focuses on establishing experience design with respect to foundational findings   [Design for Location: The experience itself](https://designforlocation.org/experience.html).*
 
+**THEME -** The experience mirrors the street art and graffiti aesthetic of the site and encourages participants to engage with their own contributions of short digital literary works. 
+
+**NARRATIVE -** The experience looks to support an emergent and everchanging narrative that's driven by the interactions and contributions of participants. While the narrative is not predetermined, the design enforces shallow linearity such that more recent contributions works occur at the beginning of the display
+
+**INTERACTIVE -** The experience is designed for active interaction from passer-by participants via a simple mobile phone interface. The experience responds to interactions by immediately displaying contributed textual content.  
+
+**LOCATION-SPECIFIC -** This is *transferrable world* experience that was been designed with a specific location in mind, though it can be ported to similar locations with minor changes.
+
+**LOCATION-BOUNDARY -** The experience is restricted to the installation location by using a rolling code that must be entered by participants to enable interaction with the mobile phone editor interface. 
+
+**NODE: TRIGGER -** The experience encourages people passing by to contribute with a simple call to action and instruction on how start interacting. A short URL is displayed, that upon being entered into a users phone, provides an interface for contributing text. 
+
+**NODE: SITE -** The experience is integrated into active transit way under a highway overpass.  
 
 ## Design Activities
 
@@ -25,7 +41,7 @@ The **Design for Location** framework has been used to establish guiding questio
 
 ## Evaluation and Refinement
 
-Due to the nature of the site and technology installation required, we were unable to conduct a real-world evaluation on site. Instead, we adapted the prototype to work on standard projectors and commodity hardware, such that we could conduct evaluation sessions on campus instead. 
+Due to the nature of the site and technology installation required, we were unable to conduct a real-world evaluations on site. Instead, we adapted the prototype to work on standard projectors and commodity hardware, and conducted focus-group based evaluation sessions on campus in simulated contexts. 
 
 ### Evaluation Session #1
 
