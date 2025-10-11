@@ -7,6 +7,16 @@
 *This section focuses on establishing foundational aspects and considerations based on [Design for Location: laying the foundation](https://designforlocation.org/foundation.html).*
 
 - **Academic studies**: what does the literature say about the problem you are exploring;
+
+*Research on the influential elements of user-centred digital art design for public space*  
+*Xu Jiang , Qiong Wu, Qi Jia & Ziwen Jiang [https://doi.org/10.1038/s41598-025-99821-z](https://doi.org/10.1038/s41598-025-99821-z)*
+
+>… interactivity greatly enhances users’ sense of participation and immersion, making them part of the artistic creation process.
+
+>analysis shows that scale has the greatest influence, followed by management and operation, and accessibility … it is crucial to first consider the scale of the space. Designers should evaluate scale from multiple perspectives and tailor it to local conditions to promote positive participation. Accessibility is also a critical factor.
+
+>Our analysis reveals that accessibility and economic factors significantly drive willingness to Participate more than the aesthetic elements emphasized in prior literature.
+
 - Other published documents: statistics or reports that help map the domain;
 - **Primary data**: interviews, focus groups or surveys of target users;
 - **Observations**: what is the use context;
