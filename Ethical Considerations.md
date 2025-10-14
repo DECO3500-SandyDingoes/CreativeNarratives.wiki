@@ -12,3 +12,32 @@
 
 **Project Closure** – Once people contribute, they may feel a sense of ownership to their words and expect it to remain visible. If the project ends, removing it without explanation could feel like erasing those voices. Archiving contributions online or in a physical record so community input is not abruptly lost.
 
+# Risk Assessment Table 
+
+# Using Tarot Cards
+
+# Ethical Disclaimer canvas 
+## THE CURRENT SITUATION IS...
+
+## THE STAKEHOLDERS ARE...
+
+## OUR DESIGN INTENTIONS ARE...
+- What do you want to change in the current situation? Why?
+
+
+## UNETHICAL SITUATIONS WITH OUR DESIGN...
+- What dark, wrong or weird situations can you come up with? What would be really wrong?
+- What happens when it is used over a longer period of time?
+- What if it is used by the ‘wrong’ people? Or shared by different people?
+- What if it is used in a different context? Or for a different purpose? Or combined with other technology?
+- Who can access it? What happens if people hack it?
+
+
+## WE TAKE RESPONSIBILITY FOR... 
+- Which situations fall within the ethical scope of the project? Why?
+
+## WE DO NOT TAKE RESPONSIBILITY FOR...
+- Which situations are outside the ethical scope of the project? Why?
+- Which might be someone else’s responsibility?
+
+
