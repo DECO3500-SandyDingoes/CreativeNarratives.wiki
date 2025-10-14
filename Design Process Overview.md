@@ -1,3 +1,14 @@
+based on the spec we need:
+# Promotional Materials (need to be up front)
+# Link to Prototype (maybe we just link it to the readme since its explained there?)
+# Prototype Summary 
+- what is the problem/opportunity space and how did you address it?
+- Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. 
+- Mention any limitations and relevant theory.
+
+# Include a list of who did what in the project.
+
+
 **Creative Narratives** aims to investigate collaborative public art installations as a medium for supporting community narrative and awareness. We focus on designing a location specific experience to facilitate sharing of local stories and happenings. 
 
 *The [Design for Location](https://designforlocation.org/) framework has been used to establish guiding questions throughout our design process.* 
@@ -62,3 +73,5 @@ Implications...
 ### Evaluation Session #2
 
 ### Future Work
+
+
