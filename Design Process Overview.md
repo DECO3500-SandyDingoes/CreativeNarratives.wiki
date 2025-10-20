@@ -3,8 +3,22 @@ based on the spec we need:
 # Link to Prototype (maybe we just link it to the readme since its explained there?)
 # Prototype Summary 
 - what is the problem/opportunity space and how did you address it?
+People experience a disconnect with their local communities. Staying informed often requires actively seeking and joining specific social media groups. These requirements can exclude people visiting the area, people with limited digital literacy, and people who don't use social media platforms. 
+
+Traditional tools like community noticeboards limit authors and are limited based on material availability and environmental factors. Across cities, marginalised zones have become lost opportunities for connection and community engagement.
+
+**Concept** 
+A public interactive art installation designed to support emergent community storytelling and local awareness through a slow localised stream of short textual posts.
+
+People can share thoughts, ideas, projects, events, advertisements, and more,  that others in the area can see while passing by on their daily walk or commute.
+The installation will be a laser projection onto the underside of the Ekibin Park South overpass along the Norman Creek Pathway. People passing by can use a simple mobile-first web interface to author content. Publishing content requires a connection code that refreshes every 5 minutes, ensuring that only people physically present can contribute. 
+The work enables both same-place same-time, and same-place different-time interactions, allowing people to connect with others who are currently present or those who have passed through before them. It fosters genuine community connection and presence, supporting meaningful interaction in the local community, beyond traditional social media platform norms. 
+
+
 - Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. 
 - Mention any limitations and relevant theory.
+
+
 
 # Include a list of who did what in the project.
 
