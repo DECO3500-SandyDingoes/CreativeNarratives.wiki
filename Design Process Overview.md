@@ -1,5 +1,8 @@
 based on the spec we need:
 # Promotional Materials (need to be up front)
+![conference poster](img/Poster.png)
+![promotional prompt cards](img/prompt_card.png)
+
 # Link to Prototype (maybe we just link it to the readme since its explained there?)
 # Prototype Summary 
 - what is the problem/opportunity space and how did you address it?
