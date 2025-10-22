@@ -108,7 +108,24 @@ Used this to guide our design
 
 
 # Evaluation and Iterative Design 
-Since we can't deploy it in the actual location we made an adjusted prototype so we can do a small scale evaluation on UQ campus 
+Here we evaluate how well the system supports the creation of a shared narrative within a community. Due complexity and feasibility issues with installing a full-scale prototype at the site, we instead build a simulator and evaluation specific version of the prototype.
+The evaluation version of the prototype will be temporarily installed at the UQ St. Lucia campus, outside of the Liveris building, during evening hours where there will be increased foot traffic.
+We will be looking at how effectively the system captures the attention of people passing by and how well it supports them sharing a short story about their day.
+
+
+We evaluated using multiple methods, through passive observation and actively through some interviews and getting people engage
+Looking at emergent behaviour and 
+
+**Oberservations**: guiding questions 
+-	Do they stop to look or look at it while walking past. 
+-	Do they stop and interact and engage with the installation. 
+-	Is it disrupting/congesting the flow of other people walking. 
+-	How long do they engage for 
+-	Are people pointing out to friends, taking pictures of it, discussing the words from other’s contributions 
+-	Demographic: commuters and group composition (friend groups, alone).
+-	Does it create conversation 
+
+**Interviews**
 
 ## Iteration 1 
 ### Feedback 
