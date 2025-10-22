@@ -66,7 +66,7 @@ The site is a large greenspace that looks onto an overpass for the pacific motor
 ![chosen - under overpass](img/site_chosen1.png.jpg=20x20)
 ![chosen - overpass front view](img/site_chosen2.png.jpg=20x20)
 
-We chose the space beneath the bridge as our focus area, beside the drainage channel. The underside is an active graffiti spot, and some people occasionally cut through to view the artwork. It’s only a slight detour from the main path, so it won’t interrupt traffic or displace [graffiti artists](Ethical-Considerations). The location stays visible enough to invite discovery while letting visitors choose their level of engagement.
+We chose the space beneath the bridge as our focus area, beside the drainage channel. The underside is an active graffiti spot, and some people occasionally cut through to view the artwork. It’s only a slight detour from the main path, so it won’t interrupt traffic or [displace graffiti artists](Ethical-Considerations#graffiti-culture). The location stays visible enough to invite discovery while letting visitors choose their level of engagement.
 
 
 # Concept 
