@@ -1,8 +1,27 @@
 The design should be guided by https://designforlocation.org/framework.html
 
+# Initial Domain: Social Art 
 
-# Research in Existing Projects 
-We looked ot exisiting projects for inspirations and what we could draw from them. Why and what worked or didn't that could be used to inform our project. The focus is to look at projects that facilitates an experience. People who are not necessarily looking for anything, but will spontaneously stumble upon the project and through interacting feel more conencted to the place/people and community around them.
+our starting domain social art 
+
+# Initial Problem Space 
+talk about liminal spaces 
+
+# Research on Liminal Spaces 
+What we found and what was interesting 
+
+the potential high level spots in brisbane we looked at - street, parks, between buildings etc 
+what could 
+
+
+
+# Final Problem Space - Community 
+Chose to use liminal space as a grounding point to focus on how we can connect communities 
+
+
+
+# Research into Existing Projects 
+We looked ot exisiting social art projects that aim to connect communities for inspirations of  and what we could draw from them. Why and what worked or didn't that could be used to inform our project. The focus is to look at projects that facilitates an experience. People who are not necessarily looking for anything, but will spontaneously stumble upon the project and through interacting feel more conencted to the place/people and community around them.
 
 
 ## [Before i die wall](https://www.candychang.com/beforeidie/ ) 
@@ -32,6 +51,13 @@ We looked ot exisiting projects for inspirations and what we could draw from the
 - Creating a fun sensory experience – something we'd like to bring to our approach
 ![Hand holding pulse of the city installation](img/pulse_city.png=20x20)
 
+
+# Ideation 
+brainstorm different ways we can connect communities 
+sketching maybe paste miro board into here
+use presentation ideas 
+
+
 # Sites
 We had multiple potential spaces that we looked at iniitally that had these liminal spaces. 
 - West End Waterfront
@@ -41,7 +67,8 @@ We had multiple potential spaces that we looked at iniitally that had these limi
 
 
 # The People 
-## Chosen Site - Norman Creek Observations 
+## Chosen Site
+### Norman Creek Observations 
 Walked along the Norman Creek Pathway between 1600 – 1730 
 **Goal**: Understand who uses the area and how they interact with different spaces, in order to identify suitable locations for the installation.
 ![observation-corridors](img/site_observation1.jpg=20x20)
@@ -58,15 +85,24 @@ Overall, the site works as a dynamic corridor with small pockets of casual obser
 - Respect the established graffiti culture
 - Avoid disrupting the daily flow of commuters and recreational users
 
-## Chosen Site - Ekibin Park Area 
+
+### Interview on Values
+use presentation slide content 
+
+### Chosen Context - Ekibin Park Overpass 
 ![map view chosen site](img/site_chosen_aerial.png=20x20)
 
 The site is a large greenspace that looks onto an overpass for the pacific motor way. It is located along a stretch of the Norman Creek pathway, pathway which connects Annerley and Greenslopes and passing the Greenslopes bus station. The overpass sits above the Ekibin Park Street Art Wall, a council designated legal spray and graffiti zone. The pathway supports a range of pedestrian and cyclist traffic to supporting areas
 
-![chosen - under overpass](img/site_chosen1.png.jpg=20x20)
+![chosen - under overpass](img/site_chosen1.png.jpg)
 ![chosen - overpass front view](img/site_chosen2.png.jpg=20x20)
 
 We chose the space beneath the bridge as our focus area, beside the drainage channel. The underside is an active graffiti spot, and some people occasionally cut through to view the artwork. It’s only a slight detour from the main path, so it won’t interrupt traffic or [displace graffiti artists](Ethical-Considerations#graffiti-culture). The location stays visible enough to invite discovery while letting visitors choose their level of engagement.
+
+## Cultural Probes 
+
+## more interviews done 
+
 
 
 # Concept 
@@ -83,6 +119,9 @@ The physical installation has two major components:
 -	A galvanometer-based laser projection system with appropriately high scan angle and kilo points per second (kpps), and relatively low beam divergence. The scan angle would need be large enough to support projection on the bridge surfaces from the mounting location of the projector, and the kpps and beam divergence would need to be appropriate to support the level of detail required to project the styled text onto the bridge.
 These components should be mounted high above the ground on the bridge structure to ensure they are protected from the elements (e.g., the site is a drainage way, which can flood during heavy rain) and from passers-by who may cause damage to the system.
 
+
+
+
 ## The interface for authoring (Editor System)
 Mobile phone - something tangible might be spray painted or abused, it’s a limitation of the location. 
 - The design and technical aspects of the mobile interface
@@ -93,18 +132,25 @@ Mobile phone - something tangible might be spray painted or abused, it’s a lim
 - Validation of Design choices
 
 
+## Design 
+### Concept Sketches of Installation 
+Went through different iterations of what we could potentially do 
+![Overpass sketch](img/designsketch_installation1.jpg)
+![Overpass sketch](img/designsketch_installation2.jpg)
+
+Using this idea
+![Overpass sketch](img/designsketch_installation3.jpg)
+
+### Design of Editor
+#### Wireframes
+#### Final Design 
+
+## Storyboard
+
 
 
 # Location for Design Framework 
 Used this to guide our design 
-
-# Initial Design 
-
-## Concept sketches 
-### Chosen concept 
-## Wireframes 
-
-## Storyboard
 
 
 # Evaluation and Iterative Design 
