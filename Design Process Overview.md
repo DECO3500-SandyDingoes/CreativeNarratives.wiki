@@ -17,27 +17,32 @@ People can share thoughts, ideas, projects, events, advertisements, and more,  
 The installation will be a laser projection onto the underside of the Ekibin Park South overpass along the Norman Creek Pathway. People passing by can use a simple mobile-first web interface to author content. Publishing content requires a connection code that refreshes every 5 minutes, ensuring that only people physically present can contribute. 
 The work enables both same-place same-time, and same-place different-time interactions, allowing people to connect with others who are currently present or those who have passed through before them. It fosters genuine community connection and presence, supporting meaningful interaction in the local community, beyond traditional social media platform norms. 
 
-
 - Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. 
 - Mention any limitations and relevant theory.
 
-
-
 # Include a list of who did what in the project.
 **Adithya** 
+
 - Coding prototype (first iteration of mobile interface)
+
 **Divya**
+
 - Design of all promotional material
 - Prototype design: wireframes, concept sketches,  
-- 
+
 **Ee Thung**
+
 - Ethical considerations
 - Promotional material: writing prompts, poster content, design
 - Documentation: ethical considerations, inspiration research
+
 **Jasper** 
+
 - Coding prototype (installation, mobile interface & evaluation)
 - Poster content
+
 **Mariana**  
+
 - Interviews
 - Cultural probes 
 
