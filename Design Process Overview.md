@@ -24,6 +24,24 @@ The work enables both same-place same-time, and same-place different-time intera
 
 
 # Include a list of who did what in the project.
+**Adithya** 
+- Coding prototype (first iteration of mobile interface)
+**Divya**
+- Design of all promotional material
+- Prototype design: wireframes, concept sketches,  
+- 
+**Ee Thung**
+- Ethical considerations
+- Promotional material: writing prompts, poster content, design
+- Documentation: ethical considerations, inspiration research
+**Jasper** 
+- Coding prototype (installation, mobile interface & evaluation)
+- Poster content
+**Mariana**  
+- Interviews
+- Cultural probes 
+
+
 
 
 **Creative Narratives** aims to investigate collaborative public art installations as a medium for supporting community narrative and awareness. We focus on designing a location specific experience to facilitate sharing of local stories and happenings. 
