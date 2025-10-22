@@ -15,7 +15,7 @@ We looked ot exisiting projects for inspirations and what we could draw from the
 - Anonymity - people felt comfortable to write whatever even when it’s normally considered private and in some cases deeply personal information. 
 - Feeling connected on a deeper level – as people are sharing specific experiences/goals  
 - Destigmatizing death
-![Before i die wall - house](img/BIDWall1.png=20x20)
+![Before i die wall - house](img/BIDWall1.png)
 ![Before i die wall - closeup](img/BIDWall2.png=20x20)
 
 
