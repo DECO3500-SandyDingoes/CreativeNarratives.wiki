@@ -302,7 +302,7 @@ We will be looking at how effectively the system captures the attention of peopl
 We evaluated using multiple methods, through passive observation and actively through some interviews and getting people engage
 Looking at emergent behaviour and 
 
-**Oberservations**: guiding questions 
+**Guiding Questions Oberservations**: 
 -	Do they stop to look or look at it while walking past. 
 -	Do they stop and interact and engage with the installation. 
 -	Is it disrupting/congesting the flow of other people walking. 
@@ -311,24 +311,74 @@ Looking at emergent behaviour and
 -	Demographic: commuters and group composition (friend groups, alone).
 -	Does it create conversation 
 
-**Interviews**
+**Interviews and Survey**:
+-	What made you decide to contribute?
+-	How did it feel to contribute?
+-	Do you feel a part of something more, of a community? 
+-	Would you come back to this? Why/why not?
+-	Anything else you’d like us to know?
+
 
 ## Iteration 1 
 
 ![Iteration 1 overview image](img/first_iteration.jpg)
+System to support authoring and sharing of short stories using projected text stylised for the specific context. Authoring is done using a simple mobile phone interface. Stories are collated and displayed based on popularity of topic.
 
-For 1st iteration we had 2 evaluations:
-Evaluation 1 - same spatial context 
+### Evaluation 1 - Spatial Context 
+This evaluation was conducted in a space similar to where and when our project concept would be situated, an area people mostly commute through. The focus was on **passive observation**: Would people interact without being prompted? Would it spark conversation? Would it cause any disturbance?
 
-Evaluation 2 - focus group
+**Place**: Andrew Liveris common level 2 outdoor area, projected onto the wall above the lift. 
 
-### Feedback 
+### Findings - Evaluation 1 
 
-### Potential Changes
-### Improvements Implemented
+- Limited engagement: It was difficult to elicit interactions.
+>Could add some initial contributions so it isn’t blank and feels more inviting, prompting people to participate.
+
+- Projection and visibility issues: The surface and positioning caused problems with visibility and engagement. From certain angles, it couldn’t be seen clearly, and the space’s brightness made the normal projector ineffective.
+
+
+### Evaluation 2 - Focus Group
+We found it challenging to determine whether our project leaned more toward utility or art, and whether it effectively facilitated social interaction. Most feedback from evaluation interactions was limited to comments like “It’s cool.” 
+
+>Informal stand-up feedback: We were advised by the teaching team to conduct more focused user evaluations using focus groups, exploring emergent activities and behaviours when people engage with it together.
+
+Key areas to explore:
+- Evaluate the installation as a probe: What happens when five people interact with it at once?
+
+- Identify where flexible, in-context interactions occur and how users adapt.
+
+- Consider how people begin engaging with it — what scaffolding or guidance is needed?
+
+- Focus on who interacts and how: set it up in different contexts to see varied responses.
+
+- Strike a balance between observing emergent behaviour and providing subtle prompts.
+
+This evaluation focused on observing emergent behaviour — putting a focus group of 6 people in front of the installation and see how they naturally interacted with it and with each other.
+
+### Findings - Evaluation 2
+
+- Participants often look up from their phone to the installation before saving expecting immediate feedback once they started typing but not receive any.
+> Installation needs to provide feedback for interactions & have a clear interaction progression.
+
+- People didn’t understand how to start interacting with the installation. 
+>URL and code were not invitational enough; we need to present a clear invitation to interact.
+
+- Issues with the complexity and interaction flow of the mobile authoring interface, resulting in accidental and mistyped text.
+>Need to resolve editor interface bugs causing phantom text and misedits in user created content. need to be improved and simplified
+
+#### Social Observations
+- One passerby outside the focus group stopped to interact with the installation.
+
+- Awareness: Participants contributed based on what others had written, often pointing out funny or interesting phrases they saw projected.
+
+- Some participants discussed their contributions in real-time, asking friends what they had added or getting suggesitons on what to write.
 
 ## Iteration 2 
+Use real-time activity representation to provide feedback and to support awareness. Invert interaction flow for connection then authoring. Reduce scope of editing features for mobile authoring interface. 
+
+### Improved Implemetation
 ### Feedback 
+- Participants included basic text emoticons to express themselves but were restricted by limited character set.
 ### Potential Changes
 ### Improvements Implemented
 
