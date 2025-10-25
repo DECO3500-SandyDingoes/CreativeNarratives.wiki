@@ -116,6 +116,37 @@ We looked ot exisiting social art projects that aim to connect communities for i
 - Creating a fun sensory experience – something we'd like to bring to our approach
 ![Hand holding pulse of the city installation](img/pulse_city.png=20x20)
 
+## Academic Studies
+
+Jiang, X., Wu, Q., Jia, Q. et al. Research on the influential elements of user-centred digital art design for public space. Sci Rep 15, 15252 (2025). https://doi.org/10.1038/s41598-025-99821-z  
+
+>With the support of digital technology, users can interact with artworks in real—time and even manipulate and transform the works. This interactivity greatly enhances users’ sense of participation and immersion, making them part of the artistic creation process. 
+
+The level and form of user interactivity with our installation we will likely influence the sense of participation for community members. We will need to prioritise interactions give a sense of influence by utilising feedback mechanisms to show the effects of people's inputs. 
+
+The core activity that we aim to support with our installation is collaboration on shared narrative, meaning that community members should be able to both read and write to the narrative. When designing the interactions that enable this activity, we will need to ensure users feel a deep sense of participation by showing real-time changes on installation itself. We could also have the installation provide an indication of the number of people actively contributing to the narrative at that moment, providing publicly visible feedback of the current community who is contributing.    
+
+>The concept of time in digital art refers to the temporal dimension involved in the creation and interaction of digital artworks. From a research perspective, it includes three aspects: interaction response time, interaction duration, and the temporal aspect of the artwork itself. Interaction response time refers to the speed at which a digital artwork responds to user input during the interaction process. This is often a key element in digital art, as user experience is a crucial aspect of digital art. Interaction duration refers to the length of time that users interact with digital artworks34. This duration directly affects user experience and the presentation form of the artwork. The temporal aspect of the artwork refers to the time concept inherent in the digital artwork itself, including the time expressed by the artwork and the relationship between time and space. 
+
+Focusing on the temporal aspects will be important as the goal of our installation is to provide a shared narrative overtime, within the local community. We will need to include elements that give a notion of time to support the temporal nature of narrative. This could lead to design implications around how the narrative (i.e., short user stories) is displayed. For example, older stories could sit further along on the installation visualisation or become faded into the background. 
+
+>Mediation analysis shows that scale has the greatest influence, followed by management and operation, and accessibility. Therefore, when integrating digital art into public spaces, it is crucial to first consider the scale of the space. Designers should evaluate scale from multiple perspectives and tailor it to local conditions to promote positive participation. Accessibility is also a critical factor; as C. Alexander noted, the first element of space is accessibility (C. Alexander, 2004). Hence, when implementing digital art in public spaces, designers must consider the convenience of access based on the intended exhibition effect. 
+
+We will need to carefully consider how the installation fits into the space with respect to scale. The Installation will likely feature a visual display of community contributed narrative. This visual display could take on a range of forms and scales, from a small display computer monitor type display, to a projection on to the entire side of a large building. We will need to carefully consider the size of the display to ensure it supports accessibly and interaction, while also not disappearing into the space or fully dominating it. 
+
+>Our analysis reveals that accessibility and economic factors significantly drive willingness to Participate more than the aesthetic elements emphasized in prior literature. 
+
+Ensuring the lowest possible barrier for interacting with the installation will be critical to driving participation. We will need to ensure streamlined interactions that get users interacting quickly and easily. Ease of interaction and engagement is more important than aesthetic elements alone. 
+
+Szubielska, M., Imbir, K. & Szymańska, A. The influence of the physical context and knowledge of artworks on the aesthetic experience of interactive installations. Curr Psychol 40, 3702–3715 (2021). https://doi.org/10.1007/s12144-019-00322-w  
+
+>Participants who viewed installations in the gallery, compared to the viewers in the classroom context, preferred the exhibition more 
+
+The context in which installation art is viewed influences the enjoyment of the work by participants. We will need to carefully consider the context for our project installation to ensure we archive our goal of facilitating shared a narrative between community members. For example, if we setup the installation in a location where there is surrounding existing public art, our installation will also likely gain higher appreciation as public art too. 
+
+>Participants who knew the titles and descriptions of the installations preferred the exhibition more than those who knew only the original titles and those who saw the exhibition in a control condition; this is consistent with the results of research on the impact of contextual information on the aesthetic appreciation of paintings (Swami 2013). 
+
+Providing titles and descriptions not only increased the intelligibility of works but also increases the appreciation of works. A design implication here could be that, by providing a description of our installation, users will likely have increased appreciation of it, as they will be more likely to understand the intent of the installation, and thus be able to make a judgement about how it fits their values. 
 
 # Ideation 
 brainstorm different ways we can connect communities 
