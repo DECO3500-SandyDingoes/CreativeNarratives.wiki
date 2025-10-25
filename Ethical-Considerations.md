@@ -17,6 +17,8 @@ We also noticed during evaluation that people tend to post in response to whatâ€
 Because content is public, users may sometimes come across messages that feel uncomfortable or inappropriate. One of the main concerns raised during our evaluations was the legitimacy of events being posted. However, this risk is similar to putting up a poster or sharing something on social media, you can never be entirely sure what youâ€™ll come across, so users need to use their own judgment to decide how much they trust the content. 
 The community could play a role by adding posts to push questionable posts out of visibility.
 
+>Legitamacy of things being posted was one of the main concerns we found during our [evaluations](Ongoing-Design-Documentation#final-iteration)
+
 ## Road safety
 The site sits beside a busy road, so there is a risk of distracting drivers. At the moment, surrounding trees block most of the projection from view. The environment should be monitored and adjustments made if surrounding changes that creates a distraction for drivers. 
 
