@@ -68,6 +68,8 @@ Due to the nature of the site and the expensive technology installation required
 
 ### Iteration 1
 
+Include outcomes from first standup here and link...
+
 Findings... didn't get much engagement 
 
 Implications... 
@@ -75,6 +77,8 @@ Implications...
 ### Iteration 2
 
 ### Iteration 3 (Final)
+
+Include outcomes from second standup here and link...
 
 ## Future Work
 

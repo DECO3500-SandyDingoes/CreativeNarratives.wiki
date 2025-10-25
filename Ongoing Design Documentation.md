@@ -201,6 +201,37 @@ We chose the space beneath the bridge as our focus area, beside the drainage cha
 
 ## Cultural Probes 
 
+
+## more interviews done 
+
+# Concept 
+
+The concept we settled on is an interactive art installation, [**UNDER.PLACE**](https://under.place/), that aims to facilitate sharing of ideas, events, news and general happenings in the local area. It does so by providing a medium for people to contribute and view narrations of local experiences and happenings. This supports the creation of a shared narrative within the local community, with the intention of increasing connection and engagement with the community.
+
+# The Prototype 
+
+## Design Implications
+The system must support the ability for people in the immediate vicinity (i.e., within viewing distance of the installation) to contribute short text-based narrations, while preventing contributions from people who are not. We achieve this by projecting a code on the installation that must be entered by the user when submitting. The code changes every 5 minutes, preventing later access or access when not at the site.
+The system must support the ability for people to write short text-based narrations, while not interfering the street art space below or being in the path of the drainage way which is subject to flooding. To support this interaction, we have developed a simple web application accessible at the URL under.place. The URL is projected by the installation and has been specifically chose to be short and easy to enter. Upon entering the URL the user is presented with a simple text authoring interface where they input and style text with a range of fonts and colours.
+
+## The Installation at the site (Display System)
+The physical installation has two major components:
+-	A weatherproof compute module, such as a raspberry Pi, with an internet connection and power source. The compute module is responsible for loading data from the cloud service and rendering it into vector graphic output which is then used to drive the projector.
+-	A galvanometer-based laser projection system with appropriately high scan angle and kilo points per second (kpps), and relatively low beam divergence. The scan angle would need be large enough to support projection on the bridge surfaces from the mounting location of the projector, and the kpps and beam divergence would need to be appropriate to support the level of detail required to project the styled text onto the bridge.
+These components should be mounted high above the ground on the bridge structure to ensure they are protected from the elements (e.g., the site is a drainage way, which can flood during heavy rain) and from passers-by who may cause damage to the system.
+
+## The interface for authoring (Editor System)
+Mobile phone - something tangible might be spray painted or abused, it’s a limitation of the location. 
+- The design and technical aspects of the mobile interface
+- Early Interface user testing using Figma prototype.
+- Late interface testing using the prototype.
+- Design evaluation
+  - How well does our design support the space's narrative
+- Validation of Design choices
+
+
+## Design 
+
 ## Framework: Design for Location
 
 *This section focuses on establishing experience design with respect to foundational findings   [Design for Location: The experience itself](https://designforlocation.org/experience.html).*
@@ -219,38 +250,6 @@ We chose the space beneath the bridge as our focus area, beside the drainage cha
 
 **NODE: SITE -** The experience is integrated into active transit way under a highway overpass.  
 
-
-## more interviews done 
-
-# Concept 
-
-The concept we settled on is an interactive art installation, [**UNDER.PLACE**](https://under.place/), that aims to facilitate sharing of ideas, events, news and general happenings in the local area. It does so by providing a medium for people to contribute and view narrations of local experiences and happenings. This supports the creation of a shared narrative within the local community, with the intention of increasing connection and engagement with the community.
-
-# The Prototype 
-## Design Implications
-The system must support the ability for people in the immediate vicinity (i.e., within viewing distance of the installation) to contribute short text-based narrations, while preventing contributions from people who are not. We achieve this by projecting a code on the installation that must be entered by the user when submitting. The code changes every 5 minutes, preventing later access or access when not at the site.
-The system must support the ability for people to write short text-based narrations, while not interfering the street art space below or being in the path of the drainage way which is subject to flooding. To support this interaction, we have developed a simple web application accessible at the URL under.place. The URL is projected by the installation and has been specifically chose to be short and easy to enter. Upon entering the URL the user is presented with a simple text authoring interface where they input and style text with a range of fonts and colours.
-
-## The Installation at the site (Display System)
-The physical installation has two major components:
--	A weatherproof compute module, such as a raspberry Pi, with an internet connection and power source. The compute module is responsible for loading data from the cloud service and rendering it into vector graphic output which is then used to drive the projector.
--	A galvanometer-based laser projection system with appropriately high scan angle and kilo points per second (kpps), and relatively low beam divergence. The scan angle would need be large enough to support projection on the bridge surfaces from the mounting location of the projector, and the kpps and beam divergence would need to be appropriate to support the level of detail required to project the styled text onto the bridge.
-These components should be mounted high above the ground on the bridge structure to ensure they are protected from the elements (e.g., the site is a drainage way, which can flood during heavy rain) and from passers-by who may cause damage to the system.
-
-
-
-
-## The interface for authoring (Editor System)
-Mobile phone - something tangible might be spray painted or abused, it’s a limitation of the location. 
-- The design and technical aspects of the mobile interface
-- Early Interface user testing using Figma prototype.
-- Late interface testing using the prototype.
-- Design evaluation
-  -How well does our design support the space's narrative
-- Validation of Design choices
-
-
-## Design 
 ### Concept Sketches of Installation 
 
 
@@ -267,17 +266,16 @@ Using this idea
 > [!NOTE]  
 > Need to add final concept sketch here from Divya.
 
+### Concept Sketches of Editor
 
-### Design of Editor
-#### Wireframes
-#### Final Design 
+- Sketched wireframes
+- Storyboard
+- Figma screens
 
-## Storyboard
+### Wireframes
 
 
-
-# Location for Design Framework 
-Used this to guide our design 
+### Final Design 
 
 
 # Evaluation and Iterative Design 
