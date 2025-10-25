@@ -21,7 +21,11 @@ The community could play a role by adding posts to push questionable posts out o
 The site sits beside a busy road, so there is a risk of distracting drivers. At the moment, surrounding trees block most of the projection from view. The environment should be monitored and adjustments made if surrounding changes that creates a distraction for drivers. 
 
 ## Graffiti Culture
-The pathways under the bridge are one of the few legal graffiti spaces. The projection will be on the underside beams, this surface isn’t a legal spray zone, so it won’t take up or cover existing artworks. The style is designed to complement the graffiti rather than compete with it, so it feels connected within the special context. But interviews with local artists is important so the installation isn’t seen as replacing or diluting their space.
+>We were advised during the Week 6 stand-up to look into graffiti culture and consider the implications of sharing space with local artists, as well as how we could minimise any negative impact our installation might have.
+
+The pathways under the bridge are one of the few legal graffiti zones. Our projection will be displayed on the underside beams - greyed-out surfaces that aren’t part of the legal spray area - so it won’t cover or interfere with, or take up space for any existing or future artworks. We intentionally selected [font styles]() that complements the surrounding graffiti rather than competes with it, helping the projection feel integrated within the spatial and cultural context. 
+
+If more time permitted and the project were to be deployed, we would engage with local graffiti artists through interviews and ongoing check-ins after installation to ensure the projection isn’t perceived as replacing or diminishing their space. Through this process, we could identify further ways to iterate on and minimise any negative impacts. If it became evident that the projection posed a significant issue, we would remove it altogether.
 
 ## Wildlife and Night use
 Running the projection after dark could disturb nocturnal wildlife. Adjusting brightness of projector during nighttime to help minimise disruption. 
