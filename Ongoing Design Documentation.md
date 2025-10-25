@@ -22,11 +22,9 @@ Increasing the face-to-face interaction, giving opportunity to meet the locals o
 
 As for the project. it is an excuse for people to be able to interact and create a reason they have in common and initiate conversations. The main goal is to be able to create opportunities for a sense of belonging by giving them a sensory experience as an excuse to communicate and connect. 
 
-“Public space is therefore both a social, political, and physical space [“where things get done and where people have a sense of belonging and have an element of control over their lives”](https://re.public.polimi.it/handle/11311/686100 ) 
+Public space is therefore both a social, political, and physical space [“where things get done and where people have a sense of belonging and have an element of control over their lives”](https://re.public.polimi.it/handle/11311/686100 ) 
 
 This helps develop a sense of connection between people and the surrounding, leading to maintenance, reduced vandalism, and increased civic pride. Facilitating working collectively on improving the space creates relationships, builds trust, and establishes networks of mutual support.
-
-
 
 We initially looked at high-level spots in Brisbane - streets, parks, and spaces between buildings - to see what we could offer these areas. However, we had difficulty grounding the type of experience we wanted to provide, so we pivoted toward using liminal spaces that exist around communities, giving more purpose and context to the experience we were trying to create.
 
@@ -34,6 +32,12 @@ We initially looked at high-level spots in Brisbane - streets, parks, and spaces
 # Final Problem Space - Community 
 Chose to use liminal space as a grounding point to focus on how we can connect communities 
 
+People experience a disconnect with their local communities. Staying informed often requires actively seeking and joining specific social media groups. These requirements can exclude people visiting the area, people with limited digital literacy, and people who don't use social media platforms. 
+
+Traditional tools like community noticeboards limit authors and are limited based on material availability and environmental factors. Across cities, marginalised zones have become lost opportunities for connection and community engagement.
+
+>Domain statement 
+We are working with people who are seeking connection with community while passing through liminal community spaces, by facilitating a shared narrative. The shared narrative is supported by a computer driven multi-sensory experience.
 
 # Research
 
