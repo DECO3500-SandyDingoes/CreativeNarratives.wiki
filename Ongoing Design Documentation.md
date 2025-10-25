@@ -4,27 +4,92 @@ The design should be guided by https://designforlocation.org/framework.html
 
 our starting domain social art 
 
-# Initial Problem Space 
-talk about liminal spaces 
+# Initial Problem Space - Liminal Spaces
+Spatial context plays a fundamental role in shaping how people interact with their surroundings. Exploring unique qualities of a space: it’s history, users, physical and cultural context will help us create more meaningful interventions. ​
+
+Public Art has the potential to transform these overlooked/Liminal spaces into active social setting. By supporting participation, shared experiences and creating a "Collective Narrative" or a sense of belonging. Recognizing the spatial context will help us ensure that the public art is not placed randomly but it blends into the lived community.​
+
+**Problem Space**: In many cities, marginalized zones have gradually become "Forgotten spaces in society". These areas, often get neglected in planning and investment. These become what [Franck and Stevens](https://doi.org/10.4324/9780203799574) call ‘loose spaces,’ forgotten points in the city. An art intervention in these spaces can provide an opportunity to restore by transforming these objects of neglect in a meaning "Narrative", this will not only improve the physically existing environment but also empower the community who inhabit them. 
+
 
 # Research on Liminal Spaces 
-What we found and what was interesting 
+Places carry meaning beyond their physical characteristics. Spatial context includes understanding how communities use and perceive spaces, cultural landmarks, and the historical significance of locations. This is especially important for marginalized communities whose spatial experiences may differ from dominant narratives.
 
-the potential high level spots in brisbane we looked at - street, parks, between buildings etc 
-what could 
+["Community participation helps develop a strong sense of belonging, identity, and a feeling of being valued and accepted"](https://www.scopeaust.org.au/news/the-importance-of-social-and-community-participation)
 
+
+Increasing the face-to-face interaction, giving opportunity to meet the locals of your area and give a new meaning to the place rewrite their narrative of the place for the community.
+
+As for the project. it is an excuse for people to be able to interact and create a reason they have in common and initiate conversations. The main goal is to be able to create opportunities for a sense of belonging by giving them a sensory experience as an excuse to communicate and connect. 
+
+“Public space is therefore both a social, political, and physical space [“where things get done and where people have a sense of belonging and have an element of control over their lives”](https://re.public.polimi.it/handle/11311/686100 ) 
+
+This helps develop a sense of connection between people and the surrounding, leading to maintenance, reduced vandalism, and increased civic pride. Facilitating working collectively on improving the space creates relationships, builds trust, and establishes networks of mutual support.
+
+
+
+We initially looked at high-level spots in Brisbane - streets, parks, and spaces between buildings - to see what we could offer these areas. However, we had difficulty grounding the type of experience we wanted to provide, so we pivoted toward using liminal spaces that exist around communities, giving more purpose and context to the experience we were trying to create.
 
 
 # Final Problem Space - Community 
 Chose to use liminal space as a grounding point to focus on how we can connect communities 
 
 
+# Sites
+We decided to look at multiple potential sites that had liminal spaces but were still surrounded by active communities. 
+- West End Waterfront
+- Kangaroo Point Cliffs
+- Norman Creek Pathway
+- Places on UQ campus 
 
-# Research into Existing Projects 
+We decided to focus on a specific site so we could ground our project in a particular context. Each potential space had different characteristics, and the people who used them had different values and ways of interacting with the area, so choosing one site allowed us to tailor our approach and better inform the direction of the project.
+
+We settled on the Norman Creek Pathway, as it was a space we were more familiar with. Knowing the people and the area made it easier to gain access and conduct interviews to help inform the direction of our project. We also wanted to explore a site beyond the UQ campus, as focusing on campus communities felt less engaging and we were more interested in working with a real, open community space like Norman Creek.
+
+# Research
+## Initial Interview
+We conducted an initial interview to understand how people currently connect with their community, the challenges they face in doing so, and what could be improved based on what they value and need from those connections.
+
+**Values:**
+- **Community memory and experience** - Enjoys following people’s stories and seeing their journeys unfold. For example, an artist in the community who regularly updates and shares new work creates a sense of continuity and curiosity about what they’re doing or planning next.
+- **Contributing to community**- Values being able to give back, such as helping clean up local spaces or supporting people who may be struggling.
+- **Environment and safety** - Appreciates knowing about interesting plants or natural features in the area, as well as staying informed about local incidents or hazards.
+- **Connection to community** - Finds meaning in seeing updates of others are doing in the local area
+- **Community identity and belonging**
+
+**Experiences:**
+- Community information sources must be actively sought out
+- Primarily driven to social media to connect with local community 
+
+**Challenges:**
+- Staying in the loop about local events - often find out about events only after they’ve happened, missing chances to participate.
+- Interacting and connecting with specific individuals in the community as well as the community as a whole 
+- Fragmented stories - there was a post on a missing dog, but no updates after 
+- Information about local events or news is often scattered across multiple social media groups or platforms , making it difficult to filter or find what’s relevant.
+
+## Research into Existing Solutions  
+We explored traditional community-based solutions to understand how they currently foster connection. We also considered the challenges and limitations of these approaches, informed by insights from our initial interview. To identify what struggles are present and how we could potentially address them. 
+
+### Community Noticeboards
+- Ability to contribute is limited to users with permission and access.
+- Physical resources such as paper and ink are required to contribute.
+- Limited longevity due to environmental factors.
+- Limited space for contribution due to physical constraints.
+### Local Social Media Groups 
+- Requires membership of specific platforms and online communities.
+- Restrictions on who is allowed to access based on range of factors.
+### Murals, Graffiti, Posters, Stickers
+- Ephemeral in nature and often lost to time.
+- Low information density.
+- Limited to people with equipment and resources like spray paint.
+- Complex approval process / issues with permission and legality.
+
+
+## Research into Existing Projects - Social Art 
 We looked ot exisiting social art projects that aim to connect communities for inspirations of  and what we could draw from them. Why and what worked or didn't that could be used to inform our project. The focus is to look at projects that facilitates an experience. People who are not necessarily looking for anything, but will spontaneously stumble upon the project and through interacting feel more conencted to the place/people and community around them.
 
 
-## [Before i die wall](https://www.candychang.com/beforeidie/ ) 
+### [Before i die wall](https://www.candychang.com/beforeidie/ ) 
 (you can just copy paste images into here so coooool 😮 )
 
 - Started off as an experiment in an abandoned house, and is now a global movement (replicability is important , making it a framework for others to use in other spaces to connect people) 
@@ -36,7 +101,7 @@ We looked ot exisiting social art projects that aim to connect communities for i
 ![Before i die wall - closeup](img/BIDWall2.png=20x20)
 
 
-## [Hello Lamp Post](https://www.playablecity.com/projects/hello-lamp-post/ )
+### [Hello Lamp Post](https://www.playablecity.com/projects/hello-lamp-post/ )
 - QR codes on normal physical infrastructure: bus stops, post box, benches lamp posts. 
 - Mundane objects – isn't scary to interact with 
 - Giving back to the community – on parking meters instructions on how to pay for parking
@@ -45,7 +110,7 @@ We looked ot exisiting social art projects that aim to connect communities for i
 ![HLP QR on tree](img/lampost2.png=20x20)
 
 
-## [Pulse of the City](https://www.trendhunter.com/trends/pulse-of-the-city)
+### [Pulse of the City](https://www.trendhunter.com/trends/pulse-of-the-city)
 - Giant cartoonish heart detects your heartbeat through your palms and generates  music 
 - Played through speaker so fosters engagement to surrounding people 
 - Creating a fun sensory experience – something we'd like to bring to our approach
@@ -56,14 +121,6 @@ We looked ot exisiting social art projects that aim to connect communities for i
 brainstorm different ways we can connect communities 
 sketching maybe paste miro board into here
 use presentation ideas 
-
-
-# Sites
-We had multiple potential spaces that we looked at iniitally that had these liminal spaces. 
-- West End Waterfront
-- Kangaroo Point Cliffs
-- Norman Creek Pathway
-- Places on UQ campus 
 
 
 # The People 
@@ -86,8 +143,9 @@ Overall, the site works as a dynamic corridor with small pockets of casual obser
 - Avoid disrupting the daily flow of commuters and recreational users
 
 
-### Interview on Values
-use presentation slide content 
+
+
+
 
 ### Chosen Context - Ekibin Park Overpass 
 ![map view chosen site](img/site_chosen_aerial.png=20x20)
@@ -174,7 +232,13 @@ Looking at emergent behaviour and
 **Interviews**
 
 ## Iteration 1 
+For 1st iteration we had 2 evaluations:
+Evaluation 1 - same spatial context 
+
+Evaluation 2 - focus group
+
 ### Feedback 
+
 ### Potential Changes
 ### Improvements Implemented
 
@@ -183,10 +247,11 @@ Looking at emergent behaviour and
 ### Potential Changes
 ### Improvements Implemented
 
-## Final Iteration  
+## Final Iteration    
+### Final Prototype 
 ### Feedback 
 ### Potential Changes
-### Improvements Implemented
+
 
 
 # Future Work 
