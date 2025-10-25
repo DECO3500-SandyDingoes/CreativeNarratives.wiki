@@ -201,6 +201,25 @@ We chose the space beneath the bridge as our focus area, beside the drainage cha
 
 ## Cultural Probes 
 
+## Framework: Design for Location
+
+*This section focuses on establishing experience design with respect to foundational findings   [Design for Location: The experience itself](https://designforlocation.org/experience.html).*
+
+**THEME -** The experience mirrors the street art and graffiti aesthetic of the site and encourages participants to engage with their own contributions of short digital literary works. 
+
+**NARRATIVE -** The experience looks to support an emergent and everchanging narrative that's driven by the interactions and contributions of participants. While the narrative is not predetermined, the design enforces shallow linearity such that more recent contributions occur at the beginning of the display
+
+**INTERACTIVE -** The experience is designed for active interaction from passer-by participants via a simple mobile phone interface. The experience responds to interactions by immediately displaying contributed textual content.  
+
+**LOCATION-SPECIFIC -** This is *transferrable world* experience that was been designed with a specific location in mind, though it can be ported to similar locations with minor changes.
+
+**LOCATION-BOUNDARY -** The experience is restricted to the installation location by using a rolling code that must be entered by participants to enable interaction with the mobile phone editor interface. 
+
+**NODE: TRIGGER -** The experience encourages people passing by to contribute with a simple call to action and instruction on how start interacting. A short URL is displayed, that upon being entered into a user's phone, provides an interface for contributing text. 
+
+**NODE: SITE -** The experience is integrated into active transit way under a highway overpass.  
+
+
 ## more interviews done 
 
 # Concept 
