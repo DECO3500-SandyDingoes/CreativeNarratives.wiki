@@ -1,10 +1,17 @@
 based on the spec we need:
+
 # Promotional Materials (need to be up front)
+
 ![conference poster](img/Poster.png)
+
 ![promotional prompt cards](img/prompt_card.png)
 
 # Link to Prototype (maybe we just link it to the readme since its explained there?)
+
+![Final iteration overview image](img/final_iteration.jpg)
+
 # Prototype Summary 
+
 - what is the problem/opportunity space and how did you address it?
 People experience a disconnect with their local communities. Staying informed often requires actively seeking and joining specific social media groups. These requirements can exclude people visiting the area, people with limited digital literacy, and people who don't use social media platforms. 
 
