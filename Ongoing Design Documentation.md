@@ -275,11 +275,22 @@ Using this idea
 - Sketched wireframes
 - Storyboard
 - Figma screens
+#### Selecting Fonts 
+ matching style of space, laser projector limitation
 
 ### Wireframes
 
 
 ### Final Design 
+
+
+# Week 9 Standup
+At this stage, we had completed our research and built the main prototype based on our initial design, and were beginning to plan the evaluation phase.
+
+The feedback noted that there were no major concerns, our progress and next steps were clear. It was good to see that there was an evaluation plan, should start with testing and selecting the projector - as we now have access to the physcial computing workshop - to identify any limitations for the evaluation. 
+We were also advised to start moving project materials to the GitHub Wiki and to ensure that the API key is private.
+
+
 
 
 # Evaluation and Iterative Design 
