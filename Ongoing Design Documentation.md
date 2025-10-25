@@ -232,6 +232,9 @@ Looking at emergent behaviour and
 **Interviews**
 
 ## Iteration 1 
+
+![Iteration 1 overview image](img/first_iteration.jpg)
+
 For 1st iteration we had 2 evaluations:
 Evaluation 1 - same spatial context 
 
@@ -248,6 +251,9 @@ Evaluation 2 - focus group
 ### Improvements Implemented
 
 ## Final Iteration    
+
+![Final iteration overview image](img/final_iteration.jpg)
+
 ### Final Prototype 
 ### Feedback 
 ### Potential Changes
