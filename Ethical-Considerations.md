@@ -23,7 +23,7 @@ The site sits beside a busy road, so there is a risk of distracting drivers. At 
 ## Graffiti Culture
 >We were advised during the Week 6 stand-up to look into graffiti culture and consider the implications of sharing space with local artists, as well as how we could minimise any negative impact our installation might have.
 
-The pathways under the bridge are one of the few legal graffiti zones. Our projection will be displayed on the underside beams - greyed-out surfaces that aren’t part of the legal spray area - so it won’t cover or interfere with, or take up space for any existing or future artworks. We intentionally selected [font styles]() that complements the surrounding graffiti rather than competes with it, helping the projection feel integrated within the spatial and cultural context. 
+The pathways under the bridge are one of the few legal graffiti zones. Our projection will be displayed on the underside beams - greyed-out surfaces that aren’t part of the legal spray area - so it won’t cover or interfere with, or take up space for any existing or future artworks. We intentionally selected [font styles](Ongoing-Design-Documentation#selecting-fonts) that complements the surrounding graffiti rather than competes with it, helping the projection feel integrated within the spatial and cultural context. 
 
 If more time permitted and the project were to be deployed, we would engage with local graffiti artists through interviews and ongoing check-ins after installation to ensure the projection isn’t perceived as replacing or diminishing their space. Through this process, we could identify further ways to iterate on and minimise any negative impacts. If it became evident that the projection posed a significant issue, we would remove it altogether.
 
