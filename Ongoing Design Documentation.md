@@ -35,90 +35,9 @@ We initially looked at high-level spots in Brisbane - streets, parks, and spaces
 Chose to use liminal space as a grounding point to focus on how we can connect communities 
 
 
-# Sites
-We decided to look at multiple potential sites that had liminal spaces but were still surrounded by active communities. 
-- West End Waterfront
-- Kangaroo Point Cliffs
-- Norman Creek Pathway
-- Places on UQ campus 
-
-We decided to focus on a specific site so we could ground our project in a particular context. Each potential space had different characteristics, and the people who used them had different values and ways of interacting with the area, so choosing one site allowed us to tailor our approach and better inform the direction of the project.
-
-We settled on the Norman Creek Pathway, as it was a space we were more familiar with. Knowing the people and the area made it easier to gain access and conduct interviews to help inform the direction of our project. We also wanted to explore a site beyond the UQ campus, as focusing on campus communities felt less engaging and we were more interested in working with a real, open community space like Norman Creek.
-
 # Research
-## Initial Interview
-We conducted an initial interview to understand how people currently connect with their community, the challenges they face in doing so, and what could be improved based on what they value and need from those connections.
 
-**Values:**
-- **Community memory and experience** - Enjoys following people’s stories and seeing their journeys unfold. For example, an artist in the community who regularly updates and shares new work creates a sense of continuity and curiosity about what they’re doing or planning next.
-- **Contributing to community**- Values being able to give back, such as helping clean up local spaces or supporting people who may be struggling.
-- **Environment and safety** - Appreciates knowing about interesting plants or natural features in the area, as well as staying informed about local incidents or hazards.
-- **Connection to community** - Finds meaning in seeing updates of others are doing in the local area
-- **Community identity and belonging**
-
-**Experiences:**
-- Community information sources must be actively sought out
-- Primarily driven to social media to connect with local community 
-
-**Challenges:**
-- Staying in the loop about local events - often find out about events only after they’ve happened, missing chances to participate.
-- Interacting and connecting with specific individuals in the community as well as the community as a whole 
-- Fragmented stories - there was a post on a missing dog, but no updates after 
-- Information about local events or news is often scattered across multiple social media groups or platforms , making it difficult to filter or find what’s relevant.
-
-## Research into Existing Solutions  
-We explored traditional community-based solutions to understand how they currently foster connection. We also considered the challenges and limitations of these approaches, informed by insights from our initial interview. To identify what struggles are present and how we could potentially address them. 
-
-### Community Noticeboards
-- Ability to contribute is limited to users with permission and access.
-- Physical resources such as paper and ink are required to contribute.
-- Limited longevity due to environmental factors.
-- Limited space for contribution due to physical constraints.
-### Local Social Media Groups 
-- Requires membership of specific platforms and online communities.
-- Restrictions on who is allowed to access based on range of factors.
-### Murals, Graffiti, Posters, Stickers
-- Ephemeral in nature and often lost to time.
-- Low information density.
-- Limited to people with equipment and resources like spray paint.
-- Complex approval process / issues with permission and legality.
-
-
-## Research into Existing Projects - Social Art 
-We looked ot exisiting social art projects that aim to connect communities for inspirations of  and what we could draw from them. Why and what worked or didn't that could be used to inform our project. The focus is to look at projects that facilitates an experience. People who are not necessarily looking for anything, but will spontaneously stumble upon the project and through interacting feel more conencted to the place/people and community around them.
-
-
-### [Before i die wall](https://www.candychang.com/beforeidie/ ) 
-
-<img align="right" width="30%" src="img/BIDWall1.png">
-
-- Started off as an experiment in an abandoned house, and is now a global movement (replicability is important , making it a framework for others to use in other spaces to connect people) 
-- Became a community area: people donated chalk & moderation, washing board . are felt more safer to be around 
-- Anonymity - people felt comfortable to write whatever even when it’s normally considered private and in some cases deeply personal information. 
-- Feeling connected on a deeper level – as people are sharing specific experiences/goals  
-- Destigmatizing death
-
-
-
-
-### [Hello Lamp Post](https://www.playablecity.com/projects/hello-lamp-post/ )
-
-<img align="right" width="30%" src="img/lampost1.png">
-
-- QR codes on normal physical infrastructure: bus stops, post box, benches lamp posts. 
-- Mundane objects – isn't scary to interact with 
-- Giving back to the community – on parking meters instructions on how to pay for parking
-- What we take from it: people have full autonomy on if and how much they want to interact with it. 
-
-### [Pulse of the City](https://www.trendhunter.com/trends/pulse-of-the-city)
-
-<img align="right" width="30%" src="img/pulse_city.png">
-
-- Giant cartoonish heart detects your heartbeat through your palms and generates  music 
-- Played through speaker so fosters engagement to surrounding people 
-- Creating a fun sensory experience – something we'd like to bring to our approach
-
+We took inspiration and developed design implications from a range academic studies, existing solutions, and interviews. 
 
 ## Academic Studies
 
@@ -152,15 +71,98 @@ The context in which installation art is viewed influences the enjoyment of the 
 
 Providing titles and descriptions not only increased the intelligibility of works but also increases the appreciation of works. A design implication here could be that, by providing a description of our installation, users will likely have increased appreciation of it, as they will be more likely to understand the intent of the installation, and thus be able to make a judgement about how it fits their values. 
 
+
+## Research into Existing Projects - Social Art 
+We looked at existing social art projects that aim to connect communities for inspirations of  and what we could draw from them. Why and what worked or didn't that could be used to inform our project. The focus is to look at projects that facilitates an experience. People who are not necessarily looking for anything, but will spontaneously stumble upon the project and through interacting feel more conencted to the place/people and community around them.
+
+
+### [Before i die wall](https://www.candychang.com/beforeidie/ ) 
+
+<img align="right" width="30%" src="img/BIDWall1.png">
+
+- Started off as an experiment in an abandoned house, and is now a global movement (replicability is important , making it a framework for others to use in other spaces to connect people) 
+- Became a community area: people donated chalk & moderation, washing board . are felt more safer to be around 
+- Anonymity - people felt comfortable to write whatever even when it’s normally considered private and in some cases deeply personal information. 
+- Feeling connected on a deeper level – as people are sharing specific experiences/goals  
+- Destigmatizing death
+
+### [Hello Lamp Post](https://www.playablecity.com/projects/hello-lamp-post/ )
+
+<img align="right" width="30%" src="img/lampost1.png">
+
+- QR codes on normal physical infrastructure: bus stops, post box, benches lamp posts. 
+- Mundane objects – isn't scary to interact with 
+- Giving back to the community – on parking meters instructions on how to pay for parking
+- What we take from it: people have full autonomy on if and how much they want to interact with it. 
+
+### [Pulse of the City](https://www.trendhunter.com/trends/pulse-of-the-city)
+
+<img align="right" width="30%" src="img/pulse_city.png">
+
+- Giant cartoonish heart detects your heartbeat through your palms and generates  music 
+- Played through speaker so fosters engagement to surrounding people 
+- Creating a fun sensory experience – something we'd like to bring to our approach
+
+## Research into Existing Solutions  
+We explored traditional community-based solutions to understand how they currently foster connection. We also considered the challenges and limitations of these approaches, informed by insights from our initial interview. To identify what struggles are present and how we could potentially address them. 
+
+### Community Noticeboards
+- Ability to contribute is limited to users with permission and access.
+- Physical resources such as paper and ink are required to contribute.
+- Limited longevity due to environmental factors.
+- Limited space for contribution due to physical constraints.
+### Local Social Media Groups 
+- Requires membership of specific platforms and online communities.
+- Restrictions on who is allowed to access based on range of factors.
+### Murals, Graffiti, Posters, Stickers
+- Ephemeral in nature and often lost to time.
+- Low information density.
+- Limited to people with equipment and resources like spray paint.
+- Complex approval process / issues with permission and legality.
+
+
+## Initial Interview
+We conducted an initial interview to understand how people currently connect with their community, the challenges they face in doing so, and what could be improved based on what they value and need from those connections.
+
+**Values:**
+- **Community memory and experience** - Enjoys following people’s stories and seeing their journeys unfold. For example, an artist in the community who regularly updates and shares new work creates a sense of continuity and curiosity about what they’re doing or planning next.
+- **Contributing to community**- Values being able to give back, such as helping clean up local spaces or supporting people who may be struggling.
+- **Environment and safety** - Appreciates knowing about interesting plants or natural features in the area, as well as staying informed about local incidents or hazards.
+- **Connection to community** - Finds meaning in seeing updates of others are doing in the local area
+- **Community identity and belonging**
+
+**Experiences:**
+- Community information sources must be actively sought out
+- Primarily driven to social media to connect with local community 
+
+**Challenges:**
+- Staying in the loop about local events - often find out about events only after they’ve happened, missing chances to participate.
+- Interacting and connecting with specific individuals in the community as well as the community as a whole 
+- Fragmented stories - there was a post on a missing dog, but no updates after 
+- Information about local events or news is often scattered across multiple social media groups or platforms , making it difficult to filter or find what’s relevant.
+
+## Sites
+
+We decided to look at multiple potential sites that had liminal spaces but were still surrounded by active communities. 
+- West End Waterfront
+- Kangaroo Point Cliffs
+- Norman Creek Pathway
+- Places on UQ campus 
+
+We decided to focus on a specific site so we could ground our project in a particular context. Each potential space had different characteristics, and the people who used them had different values and ways of interacting with the area, so choosing one site allowed us to tailor our approach and better inform the direction of the project.
+
+We settled on the Norman Creek Pathway, as it was a space we were more familiar with. Knowing the people and the area made it easier to gain access and conduct interviews to help inform the direction of our project. We also wanted to explore a site beyond the UQ campus, as focusing on campus communities felt less engaging and we were more interested in working with a real, open community space like Norman Creek.
+
+
 # Ideation 
 brainstorm different ways we can connect communities 
 sketching maybe paste miro board into here
 use presentation ideas 
 
 
-# The People 
-## Chosen Site
-### Norman Creek Observations 
+# Site and People
+
+## Norman Creek Observations 
 Walked along the Norman Creek Pathway between 1600 – 1730 
 **Goal**: Understand who uses the area and how they interact with different spaces, in order to identify suitable locations for the installation.
 
@@ -201,10 +203,9 @@ We chose the space beneath the bridge as our focus area, beside the drainage cha
 
 ## more interviews done 
 
-
-
 # Concept 
-Our interactive art installation, [**UNDER.PLACE**](https://under.place/), aims to facilitate sharing of projects, events, news and general happenings in the local area. It does so by providing a medium for people to contribute and view narrations of local experiences and happenings. This supports the creation of a shared narrative within the local community, with the intention of increasing connection and engagement with the community.
+
+The concept we settled on is an interactive art installation, [**UNDER.PLACE**](https://under.place/), that aims to facilitate sharing of ideas, events, news and general happenings in the local area. It does so by providing a medium for people to contribute and view narrations of local experiences and happenings. This supports the creation of a shared narrative within the local community, with the intention of increasing connection and engagement with the community.
 
 # The Prototype 
 ## Design Implications
