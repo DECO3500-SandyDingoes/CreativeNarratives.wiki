@@ -1,7 +1,3 @@
-based on the spec we need:
-
-# Promotional Materials (need to be up front)
-
 ![conference poster](img/Poster.png)
 
 ![promotional prompt cards](img/prompt_card.png)
@@ -9,6 +5,12 @@ based on the spec we need:
 # Link to Prototype (maybe we just link it to the readme since its explained there?)
 
 ![Final iteration overview image](img/final_iteration.jpg)
+
+ADD A LITTLE DEMO VIDEO
+
+The live editor interface can be viewed at https://under.place, but is not very useful without the installation.
+
+Please see the [readme](https://github.com/DECO3500-SandyDingoes/CreativeNarratives/blob/main/README.md) for deployment instructions.
 
 # Prototype Summary 
 
@@ -27,33 +29,6 @@ The work enables both same-place same-time, and same-place different-time intera
 - Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. 
 - Mention any limitations and relevant theory.
 
-# Include a list of who did what in the project.
-**Adithya** 
-
-- Coding prototype (first iteration of mobile interface)
-
-**Divya**
-
-- Design of all promotional material
-- Prototype design: wireframes, concept sketches,  
-
-**Ee Thung**
-
-- Ethical considerations
-- Promotional material: writing prompts, poster content, design
-- Documentation: ethical considerations, inspiration research
-
-**Jasper** 
-
-- Coding prototype (installation, mobile interface & evaluation)
-- Poster content
-
-**Mariana**  
-
-- Interviews
-- Cultural probes 
-
-
 
 
 **Creative Narratives** aims to investigate collaborative public art installations as a medium for supporting community narrative and awareness. We focus on designing a location specific experience to facilitate sharing of local stories and happenings. 
@@ -61,6 +36,14 @@ The work enables both same-place same-time, and same-place different-time intera
 *The [Design for Location](https://designforlocation.org/) framework has been used to establish guiding questions throughout our design process.* 
 
 ## Research and Data Collection
+
+Include a summary of design implications from:
+
+- Academic studies
+- Interviews
+- Design for location framework
+- Existing solutions
+- Evaluations
 
 *This section focuses on establishing foundational aspects and considerations based on [Design for Location: laying the foundation](https://designforlocation.org/foundation.html).*
 
@@ -121,4 +104,29 @@ Implications...
 
 ### Future Work
 
+# Include a list of who did what in the project.
+**Adithya** 
+
+- Coding prototype (first iteration of mobile interface)
+
+**Divya**
+
+- Design of all promotional material
+- Prototype design: wireframes, concept sketches,  
+
+**Ee Thung**
+
+- Ethical considerations
+- Promotional material: writing prompts, poster content, design
+- Documentation: ethical considerations, inspiration research
+
+**Jasper** 
+
+- Coding prototype (installation, mobile interface & evaluation)
+- Poster content
+
+**Mariana**  
+
+- Interviews
+- Cultural probes 
 
