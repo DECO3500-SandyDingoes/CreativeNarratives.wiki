@@ -6,13 +6,17 @@
 
 # Functional Prototype 
 
+Side-by-side view of prototype interfaces:
+
 ![Final iteration overview image](img/final_iteration.jpg)
 
-ADD A LITTLE DEMO VIDEO
+A short simulator demo of the working prototype:
 
-The live editor interface can be viewed at https://under.place, but is not very useful without the installation.
+<iframe width="560" height="315" src="https://www.youtube.com/embed/xY7Q2rK5SBU?si=Tlm6Izmvqsh_u2SA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
-Please see the [readme](https://github.com/DECO3500-SandyDingoes/CreativeNarratives/blob/main/README.md) for deployment instructions.
+The live editor interface can be viewed at https://under.place, but is not very useful without being in context.
+
+Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/CreativeNarratives/blob/main/README.md#build-instructions) in the readme for how to build and deploy both the editor and installation software.
 
 # Problem Space and Project Overview 
 
