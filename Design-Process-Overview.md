@@ -125,8 +125,8 @@ Trying to enhance “same-place same-time” interaction, we restructured the sy
 
 We also implemented a slight interaction delay, using the principles of slow technology, to encourage reflection and low effort participation. This created a more thoughtful pace, reducing the sense of performance and promoting mindful engagement.
 
-  <img width="40%" src="img/eval_GPS_people3.jpg">
-  <img width="40%" src="img/eval_GPS_people2.jpg">
+<img width="40%" src="img/eval_GPS_people3.jpg">
+<img width="40%" src="img/eval_GPS_people2.jpg">
 
 
 ## Iteration 3 (Final)
@@ -138,6 +138,8 @@ We also extended the editor keyboard to support symbols as we noticed contributi
 A stylistic choice was made to show empty boxes when people have connected, but not yet written anything, as this supports awareness that someone is nearby and considering contributing.
 
 Participants at this stage understood the [intent](Ongoing-Design-Documentation#Final-Feedback) of the installation, where they related it back to a noticeboard or socialmedia feed.
+
+<img width="50%" src="img/iteration_3_projected.jpeg">
 
 # Functional Prototype 
 
