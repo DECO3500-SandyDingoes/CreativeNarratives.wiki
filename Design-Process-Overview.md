@@ -11,8 +11,8 @@ The poster outlines our problem space, concept and design iterations.
 The prompt cards helped people with finding topics to post about during evaluations and tradeshow.
 
 <div style="display: flex;">
-  <img width="50%" src="img/tradeshow_promo.jpeg">
-  <img width="50%" src="img/promptcard.png">
+  <img width="49%" src="img/tradeshow_promo.jpeg">
+  <img width="49%" src="img/promptcard.png">
 </div>
 
 # Problem Space and Project Overview 
