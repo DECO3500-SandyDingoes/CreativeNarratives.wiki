@@ -538,6 +538,11 @@ This evaluation focused on observing emergent behaviour — putting a focus grou
 
 - Some participants discussed their contributions in real-time, asking friends what they had added or getting suggestions on what to write.
 
+<div style="display: flex; gap: 10px">
+  <img width="40%" src="img/eval_site_liveris_lift.jpg">
+  <img width="40%" src="img/eval_GPS_people3.jpg">
+</div>
+
 ### Improved Implementation
 Focus on awareness features including real-time activity representation for text editing.
 
