@@ -209,16 +209,45 @@ The site is a large greenspace that looks onto an overpass for the pacific motor
 We chose the space beneath the bridge as our focus area, beside the drainage channel. The underside is an active graffiti spot, and some people occasionally cut through to view the artwork. It’s only a slight detour from the main path, so it won’t interrupt traffic or [displace graffiti artists](Ethical-Considerations#graffiti-culture). The location stays visible enough to invite discovery while letting visitors choose their level of engagement.
 
 ## Cultural Probes 
+It was decided that as part of the research process, a series of probes would be deployed at the location. These would be installed for a certain period. The goal was to test whether users interacted with advertisements in their surroundings.
+Three different probes were designed to be very simple and quick, requiring minimal effort from users. The following probes were selected:
+1. A binary choice between option A or B
+2. An open-ended question for users to answer
+3. A QR code linked to a survey for user feedback
+
+  <img src="img/probes_sketch.png">
+  <img src="img/probes_pics.png">
+  <img src="img/probes_setup.png">
+
+Location
+The most common points with people flow around the area were selected. This was for us to achieve more people, in addition to the fact that each point is in a location where it can be a different type of user. The points were:
+2 in the Street Art wall Ekibin park south 
+1 at the bus stop Greenslopes stop 
+1 Parking area in Barnsdale Pl 
+1 in Playground area in Ridge St and Barnsdale Pl
+
+### Results
+After a week, we did receive response for all the probes of the area. This helps us to support our hypothesis that there is an intention of interaction between potential users. Even when it is a simple test and without any specific reason, people do get to stop, observe and respond to what was asked. This makes us understand that if we implement our project, users would interact with it.
 
 
-## more interviews done 
+## Interviews 
+
+>“it makes me feel insecure to come to other times that is not early.”
+
+At Being a new place, and not knowing anything about the neighbourhood, certain places can seem suspicious and give the expectations of not being safe, creating dissatisfaction and anxiety to the new neighbours. By not having a guide or local, they can end up in a risk zone without knowing it or simply being worried for no reason.
+
+>“Hmm maybe knowing them, like to have an event just for the neighbourhood so we can know about them and in the future, **we can help each other**, like asking for help for move something heavy or if we cooked too much, give it away to the neighbours.”
+
+This has become a very common practice in Facebook groups for neighbourhoods and apartment buildings. People post when they need a parking spot, want to sell items they no longer need, or when there's an issue with common areas. It's always useful to share these things and see if anyone has information, or to join the group and stay informed about updates. While this is convenient and everything works smoothly through a Facebook group, neighbours still don't really know each other. There's no way for them to interact beyond passing each other in the building elevator or perhaps arriving home at the same time. Conversations rarely go beyond a simple "good morning." And although social media is certainly helpful when moving to a new place, allowing you to learn neighbours' opinions or check bulletin boards in elevators for updates about the building, there's still a lack of genuine human contact and meaningful connection between people.
+
+### Summary 
+Both interviews had similar points and facts that are correct. Nowadays, with inflation and the constant change in rental prices, it is normal to move and constantly change address, making it more effective to have stability in a specific area. It makes it uncommon to meet your neighbours, not to know about events, not to be aware of the area by the "what for? If we're not even going to stay" It would be good to be able to generate small connections and give another meaning to where we are even if it's not forever.
 
 # Concept 
 
-The concept we settled on is an interactive art installation, [**UNDER.PLACE**](https://under.place/), that aims to facilitate sharing of ideas, events, news and general happenings in the local area. It does so by providing a medium for people to contribute and view narrations of local experiences and happenings. This supports the creation of a shared narrative within the local community, with the intention of increasing connection and engagement with the community.
+The concept we settled on is an interactive art installation, [**under.place**](https://under.place/), that aims to facilitate sharing of ideas, events, news and general happenings in the local area. It does so by providing a medium for people to contribute and view narrations of local experiences and happenings. This supports the creation of a shared narrative within the local community, with the intention of increasing connection and engagement with the community.
 
 The work enables both *same-place same-time*, and *same-place different-time* interactions, allowing people to connect with others who are currently present or those who have passed through before them. It fosters genuine community connection and presence, supporting meaningful interaction in the local community, beyond traditional social media platform norms. 
-
 
 # The Prototype 
 
@@ -295,15 +324,12 @@ Originally, a QR code was planned for access, but this shifted to a PIN system. 
 For the digital component, we drew inspiration from playlist cover customization features. This was due to its simple and functional design that allows users to make multiple additions to their design without it becoming overwhelming, while remaining easy to use for any user. We adopted this as the main idea for how we wanted our interface to look.
 </div>
 
-
-
 #### Sketched wireframes
 <div style="display: flex; gap: 10px">
 
 <img align="left" width="30%" src="img/wireframe1.jpg">
 <img align="left" width="30%" src="img/wireframe2.jpg">
 </div>
-
 
 #### Figma screens
 In the first design, we focused on the simplicity of options, ensuring it would be as easy as possible to understand and navigate.
