@@ -227,7 +227,7 @@ We conducted an initial interview to understand how people currently connect wit
 - **Community memory and experience** - Enjoys following people’s stories and seeing their journeys unfold. For example, an artist in the community who regularly updates and shares new work creates a sense of continuity and curiosity about what they’re doing or planning next.
 - **Contributing to community**- Values being able to give back, such as helping clean up local spaces or supporting people who may be struggling.
 - **Environment and safety** - Appreciates knowing about interesting plants or natural features in the area, as well as staying informed about local incidents or hazards.
-- **Connection to community** - Finds meaning in seeing updates of others are doing in the local area
+- **Connection to community** - Finds meaning in seeing updates of what others are doing in the local area
 - **Community identity and belonging**
 
 **Experiences:**
@@ -366,8 +366,6 @@ The editor interface has the needs the following components:
 - A text input component with support for styled text with varying and interleaved fonts and colours.
   - In addition to this, a keyboard interface will need to be integrated with the text input component to enable adding and deleteing characters.
 - A button for submitting / finalising content.
-
-## Design 
 
 ## Framework: Design for Location
 

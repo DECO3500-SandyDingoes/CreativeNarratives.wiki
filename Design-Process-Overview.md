@@ -43,29 +43,26 @@ The work enables both same-place same-time, and same-place different-time intera
 
 ## Research and Discovery
 
-We reviewed a range of academic studies on user-centered digital art, influence of physical context, creative and collaborative public spaces, playful digital interventions, tangible user interfaces, socially engaged art. This lead to design implications around participation, feedback, context, scale, roles, agency, ownership, just to name a few. See the ongoing documentation section [Academic Studies](https://github.com/DECO3500-SandyDingoes/CreativeNarratives/wiki/Ongoing-Design-Documentation#academic-studies) for more.
+We reviewed a range of [academic studies](Ongoing-Design-Documentation#academic-studies) on user-centered digital art, influence of physical context, creative and collaborative public spaces, playful digital interventions, tangible user interfaces, socially engaged art. This lead to design implications around participation, feedback, context, scale, roles, agency, ownership, just to name a few. 
+
+We also looked at [existing solutions](Ongoing-Design-Documentation#Research-into-Existing-Solutions) and [social art projects](Ongoing-Design-Documentation#Research-into-Existing-Projects---Social-Art) to draw inspiration for our project, what were the constraints and how it facilitated in connecting communities. 
+
+We explored [multiple sites](Ongoing-Design-Documentation#Sites) and chose [Norman Creek Pathway, under Ekibin Park overpass](Ongoing-Design-Documentation#chosen-context---ekibin-park-overpass) as we had access to the area and people
+To establish values around community awareness and narrative we conducted an [initial interview](Ongoing-Design-Documentation#initial-domain-social-art) early in the project, followed by 3 [onsite interviews](Ongoing-Design-Documentation#interviews) once we had selected a location.
 
 
-- **Primary data**: interviews, focus groups or surveys of target users;
+During our site visits we made [observations](Ongoing-Design-Documentation#Norman-Creek-Observations) about the activities of the people in the space and how they interacted with the environment.  
 
-We conducted 3 onsite interviews, and 1 targeted interview wit people in the Annerley area to establish values around community awareness. 
+The Design for Location framework helped bring our attention to under-considered aspects of the project. This included helping us to identity that while we had established strong foundations, we lacked a clear vision for the actual experience. Applying the framework we [established core aspects of the experience.](Ongoing-Design-Documentation#framework-design-for-location)
 
-
-During our site visits we made [observations](Ongoing-Design-Documentation#Norman-Creek-Observations) about the purpose and activities of the people and how they interacted with the environment.  
-
-- Design for location framework
-- Existing solutions
-
-The Design for Location framework helps bring our attention to under-considered aspects of the project. This helped us identity that we had established strong foundations, but lacked a clear vision for the actual experience. 
-
-- Evaluations
-- Probes
-- Other published documents: statistics or reports that help map the domain;
-- Outcomes of alternative user-focused research methods & activities (e.g. probes)
-
+We deployed [cultural probes](Ongoing-Design-Documentation#cultural-probes) to test the foundational assumption that people would be intrested in interaction with others via collaborate public art pieces.
 
 ## Ideation
-- Explain how we designed to support requirements
+
+From our findings we sketched different [concepts](Ongoing-Design-Documentation#Ideation)
+<img src="img/Vision Board - Frame 1.jpg">
+
+
   <img width="50%" src="img/storyboard2.jpg">
 As a limitation of the space, we decided to not have anything [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) and opted ofr an online editor, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
 
@@ -76,6 +73,10 @@ After implementing our initial designs we went through iterative cycles of evalu
 
 Due to the nature of the site and the expensive technology installation required, we were unable to conduct a real-world evaluation on site. Instead, we adapted the prototype to work on standard commodity projectors and conducted focus-group based evaluation sessions in multiple simulated contexts. 
 
+>![WARNING]
+> Don't forget
+> **Primary data**: interviews, focus groups or surveys of target users;
+
 ## Iteration 1 
 
 [1st evaluation](Ongoing-Design-Documentation#evaluation-1---spatial-context) on the prototype tested whether people would naturally stop and interact without being prompted. The installation was positioned in a transitory campus space, similar to our project’s spatial context.
@@ -85,13 +86,15 @@ Surrounding issues we encountered We were advised to do [2nd evaluation on a foc
 This stage helped clarify that our system does support social computing focusing on *mutual awareness*.
 
 
-### Iteration 2
+## Iteration 2
 Trying to enhance “same-place same-time” interaction, we restructured the system’s [interaction flow](Ongoing-Design-Documentation#Improved-Implementation). Users first entered a PIN to “reserve” a space on the projection, which then became visibly active as they typed. Others could see the space filling, fostering more real-time awareness and social presence in  “Giving opportunities to initiate informal communication”.
 
 We also implemented a slight interaction delay, using the principles of slow technology, to encourage reflection and low effort participation. This created a more thoughtful pace, reducing the sense of performance and promoting mindful engagement.
 
 
-### Iteration 3 (Final)
+## Iteration 3 (Final)
+
+<img width="10%" src="img/stacking_ideas.png">
 
 Feedback showed confusion about where content began and ended, so we refined the visual layout. We explored different kinds of stacking arrangements before deciding on horizontal stacking structure, users can easily recognise the most recent contributions.
 
