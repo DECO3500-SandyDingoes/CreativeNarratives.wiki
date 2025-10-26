@@ -159,8 +159,10 @@ We settled on the Norman Creek Pathway, as it was a space we were more familiar 
 
 
 # Ideation 
-brainstorm different ways we can connect communities 
-sketching maybe paste miro board into here
+We had a miro board to brainstorm and sketch different ways we can connect communities, looking at general social art projects to gain inspiration
+
+<img src="img/Vision Board - Frame 1.jpg">
+
 use presentation ideas 
 ## Concept 1 
 Installing a projected or physical display-based story wall in a liminal community space. People passing by can add new words and decorate existing words to contribute to the narrative and expression. The resulting narrative stream evolves over time, reflecting the shared identity and collective voice of the area.
