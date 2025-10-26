@@ -88,7 +88,7 @@ Due to the nature of the site and the expensive technology installation required
 
 
 talk about awareness and participants engage with what's being projected[](Ongoing-Design-Documentation#social-observations)
-limitation of the space, don't have anything tangible [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) so editor system is online, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
+limitation of the space, don't have anything [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) so editor system is online, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
 
 
 
@@ -102,7 +102,7 @@ Implications...
 
 ### Iteration 2
 1st evaluation focused on similar contextual placement but had trouble getting [engagement](Ongoing-Design-Documentation#Findings-Evaluation-1) and meaningful feelback
-2nd evaluation on emegent behaviour as avised tby t use [focus groups](Ongoing-Design-Documentation#Evaluation-2-Focus-Group) 
+2nd evaluation on emergent behaviour advised to use [focus groups](Ongoing-Design-Documentation#Evaluation-2-Focus-Group) 
 
 ### Iteration 3 (Final)
 
@@ -147,9 +147,10 @@ Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/Cre
 
 **Ee Thung**
 
-- Evaluation survey
+- Documenting weekly tasks and information from meetings + studios
+- Made evaluation survey(social) + conducting all evaluations
 - Documentation: ethical considerations, site observations, stand ups, evaluation and iterative design, linkage to frameworks
- - Research: Initial interview, initial research + values & challenges, design implications from academic papers, existing projects - social art
+ - Research: Initial interview, initial research on problem space, initial research into technical tools, design implications from academic papers, existing projects - social art + existing
 - Promotional material: writing prompts, poster content, design, future work 
 - Formatting and migration of all WIKI content
 - Jasper's rubber ducky :D 
