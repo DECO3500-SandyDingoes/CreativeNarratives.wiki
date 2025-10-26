@@ -85,7 +85,7 @@ Providing titles and descriptions not only increased the intelligibility of work
 
 >[…]the attention shifts from the individual “user” to the “community” as the new subject of interest for a design that is more aware of current social dynamics” (Meroni, 2008). 
  
->“there is a deep, lasting and identity-building sense of enjoymen and satisfaction in “taking care” of people/things/places and in “putting effort” into doing things.
+>“there is a deep, lasting and identity-building sense of enjoyment and satisfaction in “taking care” of people/things/places and in “putting effort” into doing things.
 
 >Subjective well-being is related to a belief in interpersonal relationships: by helping each other, a community of support and strength has the capacity to bring people together around an idea, to get people moving, to get together to resolve a problem.
 
@@ -115,7 +115,7 @@ Providing titles and descriptions not only increased the intelligibility of work
 
 >Such spaces can be transformed into spaces of collaboration, spaces in which individuals and groups meet and perhaps discover hidden potentials and values of not only space itself, but also of their own situated knowledge and differences.” 
 
->Tactics that render those aims and actions apparently ‘harmless’, dragging more and more people and groups into the collaboration and knitting of a more and more complex net of relationships and connections that, begin wtih everyday life events and issues and build up to the most essential and genuine ‘matters of concern’2, to end up unexpectedly challenging the most rigid structures and institutions of power.” 
+>Tactics that render those aims and actions apparently ‘harmless’, dragging more and more people and groups into the collaboration and knitting of a more and more complex net of relationships and connections that, begin with everyday life events and issues and build up to the most essential and genuine ‘matters of concern’2, to end up unexpectedly challenging the most rigid structures and institutions of power.” 
 
 >the alternative and final version approved keeps on locating the new facility in the same piece of non-urban land and promotes the transformation of the historic core into a sort of tourist attraction, ‘producing the city’ on the basis of its ‘touristically productive’ potential, indifferent to everyday spaces and needs.” 
 
@@ -328,7 +328,6 @@ The most common points with people flow around the area were selected. This was 
 ### Results
 After a week, we did receive response for all the probes of the area. This helps us to support our hypothesis that there is an intention of interaction between potential users. Even when it is a simple test and without any specific reason, people do get to stop, observe and respond to what was asked. This makes us understand that if we implement our project, users would interact with it.
 
-
 ## Interviews 
 
 >“it makes me feel insecure to come to other times that is not early.”
@@ -355,20 +354,23 @@ The system must support the ability for people in the immediate vicinity (i.e., 
 The system must support the ability for people to write short text-based narrations, while not interfering the street art space below or being in the path of the drainage way which is subject to flooding. To support this interaction, we have developed a simple web application accessible at the URL under.place. The URL is projected by the installation and has been specifically chose to be short and easy to enter. Upon entering the URL the user is presented with a simple text authoring interface where they input and style text with a range of fonts and colours.
 
 ## The Installation at the site (Display System)
+
 The physical installation has two major components:
+
 -	A weatherproof compute module, such as a raspberry Pi, with an internet connection and power source. The compute module is responsible for loading data from the cloud service and rendering it into vector graphic output which is then used to drive the projector.
 -	A galvanometer-based laser projection system with appropriately high scan angle and kilo points per second (kpps), and relatively low beam divergence. The scan angle would need be large enough to support projection on the bridge surfaces from the mounting location of the projector, and the kpps and beam divergence would need to be appropriate to support the level of detail required to project the styled text onto the bridge.
 These components should be mounted high above the ground on the bridge structure to ensure they are protected from the elements (e.g., the site is a drainage way, which can flood during heavy rain) and from passers-by who may cause damage to the system.
 
 ## The interface for authoring (Editor System)
-Mobile phone - something tangible might be spray painted or abused, it’s a limitation of the location. 
-- The design and technical aspects of the mobile interface
-- Early Interface user testing using Figma prototype.
-- Late interface testing using the prototype.
-- Design evaluation
-  - How well does our design support the space's narrative
-- Validation of Design choices
 
+The editor interface will mobile phone based since a tangible interface at this location might be spray painted, abused, or damaged by drainage water. The requirement of a mobile phone to interact is a limitation of the location. 
+
+The editor interface has the needs the following components:
+
+- A connection code entry screen for keying in the code provided by the installation to start a session.
+- A text input component with support for styled text with varying and interleaved fonts and colours.
+  - In addition to this, a keyboard interface will need to be integrated with the text input component to enable adding and deleteing characters.
+- A button for submitting / finalising content.
 
 ## Design 
 
@@ -390,7 +392,7 @@ Mobile phone - something tangible might be spray painted or abused, it’s a lim
 
 **NODE: SITE -** The experience is integrated into active transit way under a highway overpass.  
 
-### Concept Sketches of Installation 
+## Concept Sketches of Installation 
 After our site visit, it became easier to visualize the concept we wanted to create. During class, we worked on different perspectives that each team member had regarding how to best execute the project. We conducted a brainstorming session and created various sketches to help us decide on the optimal approach and determine our final deliverable.
 
 <div style="display: flex; gap: 10px">
@@ -400,7 +402,7 @@ After our site visit, it became easier to visualize the concept we wanted to cre
 </div>
 
 
-#### Core idea 
+### Core idea 
 
 Display popular and new words at the front, with older contributions moving toward the back, creating a timeline of what the community is currently engaged in.
 Originally, a QR code was planned for access, but this shifted to a PIN system. Since QR codes can’t be projected effectively, the PIN offers a practical alternative. It also gives people more autonomy, allowing them to enter the URL manually if they prefer not to scan.
@@ -408,13 +410,13 @@ Originally, a QR code was planned for access, but this shifted to a PIN system. 
 
 ![Concept mockup](img/final-concept-sketch.jpeg)
 
-#### Storyboard
+### Storyboard
 <div style="display: flex; gap: 10px">
   <img width="50%" src="img/storyboard1.jpg">
   <img width="50%" src="img/storyboard2.jpg">
 </div>
 
-#### Inspiration
+### Inspiration
 
 <div style="display: flex; gap: 10px">
 
@@ -422,14 +424,14 @@ Originally, a QR code was planned for access, but this shifted to a PIN system. 
 For the digital component, we drew inspiration from playlist cover customization features. This was due to its simple and functional design that allows users to make multiple additions to their design without it becoming overwhelming, while remaining easy to use for any user. We adopted this as the main idea for how we wanted our interface to look.
 </div>
 
-#### Sketched wireframes
+### Sketched wireframes
 <div style="display: flex; gap: 10px">
 
 <img align="left" width="30%" src="img/wireframe1.jpg">
 <img align="left" width="30%" src="img/wireframe2.jpg">
 </div>
 
-#### Figma screens
+### Figma screens
 In the first design, we focused on the simplicity of options, ensuring it would be as easy as possible to understand and navigate.
 
 In the second iteration, we made changes based on internal review feedback regarding usability and user comfort.
@@ -443,19 +445,16 @@ Changed some interactions to be more intuitive, easier for mobile users to inter
 
 </div>
 
-#### Selecting Fonts 
+### Selecting Fonts 
  matching style of space, laser projector limitation
-
-### Wireframes
-
-
-### Final Design 
+We selected fonts based on 2 criteria: 
+- As the projection is outdoors we needed ensuring that it matches the style with the space and graffiti, and 
 
 
 # Week 9 Standup
 At this stage, we had completed our research and built the main prototype based on our initial design, and were beginning to plan the evaluation phase.
 
-The feedback noted that there were no major concerns, our progress and next steps were clear. It was good to see that there was an evaluation plan, should start with testing and selecting the projector - as we now have access to the physcial computing workshop - to identify any limitations for the evaluation. 
+The feedback noted that there were no major concerns, our progress and next steps were clear. It was good to see that there was an evaluation plan, should start with testing and selecting the projector - as we now have access to the physical computing workshop - to identify any limitations for the evaluation. 
 We were also advised to start moving project materials to the GitHub Wiki and to ensure that the API key is private.
 
 
@@ -470,7 +469,7 @@ We will be looking at how effectively the system captures the attention of peopl
 We evaluated using multiple methods, through passive observation and actively through some interviews and getting people engage
 Looking at emergent behaviour and 
 
-**Guiding Questions Oberservations**: 
+**Guiding Questions Observations**: 
 -	Do they stop to look or look at it while walking past. 
 -	Do they stop and interact and engage with the installation. 
 -	Is it disrupting/congesting the flow of other people walking. 
@@ -541,16 +540,16 @@ This evaluation focused on observing emergent behaviour — putting a focus grou
 - Issues with the complexity and interaction flow of the mobile authoring interface, resulting in accidental and mistyped text.
 >Need to resolve editor interface bugs causing phantom text and misedits in user created content. need to be improved and simplified
 
-- Surveys and interviews of people were generally well recieved, people were interested into coming back to see what other people wrote than contributing themselves. 
+- Surveys and interviews of people were generally well received, people were interested into coming back to see what other people wrote than contributing themselves. 
 
 #### Social Observations
 - One passerby outside the focus group stopped to interact with the installation.
 
 - Awareness: Participants contributed based on what others had written, often pointing out funny or interesting phrases they saw projected.
 
-- Some participants discussed their contributions in real-time, asking friends what they had added or getting suggesitons on what to write.
+- Some participants discussed their contributions in real-time, asking friends what they had added or getting suggestions on what to write.
 
-### Improved Implemetation
+### Improved Implementation
 Focus on awareness features including real-time activity representation for text editing.
 
 We changed the **flow of interation**. Users would first enter the PIN, a space is then reserved for them on the projection, and their text begins updating live as they type. This introduces mutual [awareness](https://doi.org/10.1023/A:1021272909573) - people nearby can see others actively contributing, notice when edits are happening, and become aware of shared presence in the same space. This encourages more same-place, same-time interactions as the CSCW principle of [“Giving opportunities to initiate informal communication”](https://dl.acm.org/doi/10.1145/142750.142769), where visibility of small actions (like typing or editing) can spark spontaneous conversations or forms of connection. 
@@ -608,7 +607,7 @@ Added borders and placement variation to section content. Increased support for 
 Many participants preferred leaving short, spontaneous messages. Making the text boxes dynamic—able to stack, cluster, or fade based on message length and time—would allow more contributions to coexist without overwhelming the projection. This could help represent the rhythm of community activity and make the feed feel more alive and layered.
 
 ## Context-Aware Curation Algorithm
-Implementing an algorithm that recognises recurring words or themes could allow the projection to highlight shared moments or topics (e.g., “great football game,” “storm last night”). This could create a living, community-driven “memory feed” that retains what people collectively care about in a given time or season.  This was a concept we initially planned to have but didnt implement due to time constraints. 
+Implementing an algorithm that recognises recurring words or themes could allow the projection to highlight shared moments or topics (e.g., “great football game,” “storm last night”). This could create a living, community-driven “memory feed” that retains what people collectively care about in a given time or season.  This was a concept we initially planned to have but didn't implement due to time constraints. 
 
 ## Multilingual and Inclusive Input
 Expanding the mobile editor to support non-Latin scripts, symbols, and diverse input methods would make the system more accessible across cultural groups. Integrating automatic configuration to match the user’s keyboard or device language could help remove technical barriers to participation, ensuring that linguistic diversity becomes part of the shared narrative.
