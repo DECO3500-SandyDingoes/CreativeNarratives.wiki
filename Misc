@@ -1,0 +1,10 @@
+# Poster draft 
+During the semester, we developed multiple designs with potential for our final poster. It needed to capture the essence of the project and clearly communicate our intended purpose. The designs evolved as we progressed, with each iteration better reflecting the personality we wanted to convey in the final image. Our goal was to create something both functional and representative of the work we had accomplished.
+     
+<img src="img/posterdraft.png">
+<img src="img/promptcard.png">
+
+
+# AI Acknowledgement 
+Adithya 
+Some parts of the webapp’s implementation and debugging were helped by an AI (e.g.  Claude), including suggestions for keyboard movement, selection handling, and paste behaviour. All code was reviewed, adapted, and integrated by me.
