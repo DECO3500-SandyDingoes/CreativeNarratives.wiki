@@ -37,10 +37,6 @@ The installation will be a laser projection onto the underside of the Ekibin Par
 
 The work enables both same-place same-time, and same-place different-time interactions, allowing people to connect with others who are currently present or those who have passed through before them. It fosters genuine community connection and presence, supporting meaningful interaction in the local community, beyond traditional social media platform norms. 
 
-# Design Process
-
-
-
 ## Research and Discovery
 
 We reviewed a range of [academic studies](Ongoing-Design-Documentation#academic-studies) on user-centered digital art, influence of physical context, creative and collaborative public spaces, playful digital interventions, tangible user interfaces, socially engaged art. This lead to design implications around participation, feedback, context, scale, roles, agency, ownership, just to name a few. 
@@ -49,7 +45,6 @@ We also looked at [existing solutions](Ongoing-Design-Documentation#Research-int
 
 We explored [multiple sites](Ongoing-Design-Documentation#Sites) and chose [Norman Creek Pathway, under Ekibin Park overpass](Ongoing-Design-Documentation#chosen-context---ekibin-park-overpass) as we had access to the area and people
 To establish values around community awareness and narrative we conducted an [initial interview](Ongoing-Design-Documentation#initial-domain-social-art) early in the project, followed by 3 [onsite interviews](Ongoing-Design-Documentation#interviews) once we had selected a location.
-
 
 During our site visits we made [observations](Ongoing-Design-Documentation#Norman-Creek-Observations) about the activities of the people in the space and how they interacted with the environment.  
 
@@ -60,11 +55,14 @@ We deployed [cultural probes](Ongoing-Design-Documentation#cultural-probes) to t
 ## Ideation
 
 From our findings we sketched different [concepts](Ongoing-Design-Documentation#Ideation)
+
 <img src="img/Vision Board - Frame 1.jpg">
 
+We sketched out and the installation and editor
 
-  <img width="50%" src="img/storyboard2.jpg">
-As a limitation of the space, we decided to not have anything [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) and opted ofr an online editor, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
+<img width="50%" src="img/storyboard2.jpg">
+
+As a limitation of the space, we decided to not have anything [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) and opted of an online editor, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
 
 
 ## Evaluation and Iteration
@@ -72,10 +70,6 @@ As a limitation of the space, we decided to not have anything [tangible](Ongoing
 After implementing our initial designs we went through iterative cycles of evaluation, reflection, and redesign. Guided by theories of awareness, slow technology, and the [Design for Location Framework](https://designforlocation.org/).
 
 Due to the nature of the site and the expensive technology installation required, we were unable to conduct a real-world evaluation on site. Instead, we adapted the prototype to work on standard commodity projectors and conducted focus-group based evaluation sessions in multiple simulated contexts. 
-
->![WARNING]
-> Don't forget
-> **Primary data**: interviews, focus groups or surveys of target users;
 
 ## Iteration 1 
 
@@ -85,12 +79,10 @@ However, initial evaluations had [limited engagement](Ongoing-Design-Documentati
 Surrounding issues we encountered We were advised to do [2nd evaluation on a focus group](Ongoing-Design-Documentation#evaluation-2---focus-group). We observed emergent social behaviours such as people pointing out others’ contributions or asking each other what to add. We also had surveys on if it facilitated their sense of community. Which was mostly received positively, and people would come back and interact with it again. 
 This stage helped clarify that our system does support social computing focusing on *mutual awareness*.
 
-
 ## Iteration 2
 Trying to enhance “same-place same-time” interaction, we restructured the system’s [interaction flow](Ongoing-Design-Documentation#Improved-Implementation). Users first entered a PIN to “reserve” a space on the projection, which then became visibly active as they typed. Others could see the space filling, fostering more real-time awareness and social presence in  “Giving opportunities to initiate informal communication”.
 
 We also implemented a slight interaction delay, using the principles of slow technology, to encourage reflection and low effort participation. This created a more thoughtful pace, reducing the sense of performance and promoting mindful engagement.
-
 
 ## Iteration 3 (Final)
 
@@ -120,9 +112,6 @@ A short simulator demo of the working prototype (https://youtu.be/xY7Q2rK5SBU)
 The live editor interface can be viewed at https://under.place, but is not very useful without being in context.
 
 Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/CreativeNarratives/blob/main/README.md#build-instructions) in the readme for how to build and deploy both the editor and installation software.
-
-
-# Future Work
 
 # Team Contributions Overview
 
