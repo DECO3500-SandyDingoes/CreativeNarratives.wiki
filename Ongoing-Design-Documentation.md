@@ -371,7 +371,8 @@ The editor interface has the needs the following components:
 
 ## Framework: Design for Location
 
-*This section focuses on establishing experience design with respect to foundational findings   [Design for Location: The experience itself](https://designforlocation.org/experience.html).*
+*During the studio activity on frameworks, we established that we had a strong foundation, but lacked specifics of the actual experience we were wanted the system to provide. We used the framework to question and document aspects of the experience with respect to foundational findings   [Design for Location: The experience itself](https://designforlocation.org/experience.html).*
+
 
 **THEME -** The experience mirrors the street art and graffiti aesthetic of the site and encourages participants to engage with their own contributions of short digital literary works. 
 

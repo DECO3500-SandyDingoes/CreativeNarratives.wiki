@@ -43,25 +43,21 @@ The work enables both same-place same-time, and same-place different-time intera
 
 ## Research and Discovery
 
-Include a summary of design implications from:
+We reviewed a range of academic studies on user-centered digital art, influence of physical context, creative and collaborative public spaces, playful digital interventions, tangible user interfaces, socially engaged art. This lead to design implications around participation, feedback, context, scale, roles, agency, ownership, just to name a few. See the ongoing documentation section [Academic Studies](https://github.com/DECO3500-SandyDingoes/CreativeNarratives/wiki/Ongoing-Design-Documentation#academic-studies) for more.
 
-- **Academic studies** raised many design implications, some of which have been outlined below. Please see [Academic Studies](https://github.com/DECO3500-SandyDingoes/CreativeNarratives/wiki/Ongoing-Design-Documentation#academic-studies) in the ongoing documentaton for more.
-  - Interactions need to support a sense of participation for community members, this can be supported by providing feedback that shows the effects of interactions (i.e., real-time updates, activity representation, shared contexts).
-  - The size of the installation needs to be carefully considered to ensure it fits the space and supports accessibly and interaction while not disappearing into the space or fully dominating it.
-  - Ensuring the lowest possible barrier for interacting with the installation will be critical to driving participation.
-  - The context in which installation art is viewed influences the enjoyment of the work by participants.
-  - Creating connections without having to "log in" or "be accepted in the group" are critical. 
-  - The design should intentionally use play to reinforce identity and community bonds rather than focusing purely on entertainment. This informs how we approach the tone and structure of participation for the installation.
-  - Plan to design the narrative projection to remain open and responsive allowing participants to move between roles of storyteller, observer, and collaborator.
-  - Aim to give users interpretive freedom and agency to shape the narrative over time through their actions.
-  - Real‑time interactivity, manipulation of the works as a reason for participation and immersion, underscoring the value of visible feedback that makes contributions feel valued.
-  - Avoid fixed authorship and allow meaning to emerge through personal choice and collective layering. This transforms participants from observers into co-creators, as their paths and interpretations reshape the work with each experience.
-  - The design of social art needs to recognise the space as part of the work itself rather than as a neutral backdrop. Instead of simply accepting institutional limits, the work can make them visible or even disrupt them by contrasting official narratives with those from community-led or self-claimed spaces.
 
 - **Primary data**: interviews, focus groups or surveys of target users;
-- **Observations**: what is the use context;
+
+We conducted 3 onsite interviews, and 1 targeted interview wit people in the Annerley area to establish values around community awareness. 
+
+
+During our site visits we made [observations](Ongoing-Design-Documentation#Norman-Creek-Observations) about the purpose and activities of the people and how they interacted with the environment.  
+
 - Design for location framework
 - Existing solutions
+
+The Design for Location framework helps bring our attention to underconsidered aspects of the project. This helped us identity that we had established strong foundations, but lacked a clear vision for the actual experience. 
+
 - Evaluations
 - Probes
 - Other published documents: statistics or reports that help map the domain;
@@ -69,44 +65,48 @@ Include a summary of design implications from:
 
 
 ## Ideation
-
-
 - Explain how we designed to support requirements
-- Storyboards
   <img width="50%" src="img/storyboard2.jpg">
+As a limitation of the space, we decided to not have anything [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) and opted ofr an online editor, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
+
+
+
+
 
 
 
 ## Evaluation and Iteration
 
-Due to the nature of the site and the expensive technology installation required, we were unable to conduct a real-world evaluation on site. Instead, we adapted the prototype to work on standard projectors and commodity hardware, and conducted focus-group based evaluation sessions on in simulated contexts. 
-
 - Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. 
 - Mention any limitations and relevant theory.
 
+After implementing our initial designs we went through iterative cycles of evaluation, reflection, and redesign. Guided by theories of awareness, slow technology, and the [Design for Location Framework](https://designforlocation.org/).
 
+Due to the nature of the site and the expensive technology installation required, we were unable to conduct a real-world evaluation on site. Instead, we adapted the prototype to work on standard commodity projectors and conducted focus-group based evaluation sessions in multiple simulated contexts. 
 
+## Iteration 1 
 
-talk about awareness and participants engage with what's being projected[](Ongoing-Design-Documentation#social-observations)
-limitation of the space, don't have anything [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) so editor system is online, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
+[1st evaluation](Ongoing-Design-Documentation#evaluation-1---spatial-context) on the prototype tested whether people would naturally stop and interact without being prompted. The installation was positioned in a transitory campus space, similar to our project’s spatial context.
+However, initial evaluations had [limited engagement](Ongoing-Design-Documentation#social-observations). 
 
+Surrounding issues we encountered We were advised to do [2nd evaluation on a focus group](Ongoing-Design-Documentation#evaluation-2---focus-group). We observed emergent social behaviours such as people pointing out others’ contributions or asking each other what to add. We also had surveys on if it facilitated their sense of community. Which was mostly received positively, and people would come back and interact with it again. 
+This stage helped clarify that our system does support social computing focusing on *mutual awareness*.
 
-
-![Iteration 1 overview image](img/first_iteration.jpg)
-Advised to do [focus groups](Ongoing-Design-Documentation#Evaluation-2-Focus-Group)
-
-Include outcomes from first standup here and link...
-
-
-Implications... 
 
 ### Iteration 2
-1st evaluation focused on similar contextual placement but had trouble getting [engagement](Ongoing-Design-Documentation#Findings-Evaluation-1) and meaningful feelback
-2nd evaluation on emergent behaviour advised to use [focus groups](Ongoing-Design-Documentation#Evaluation-2-Focus-Group) 
+Trying to enhance “same-place same-time” interaction, we restructured the system’s [interaction flow](Ongoing-Design-Documentation#Improved-Implementation). Users first entered a PIN to “reserve” a space on the projection, which then became visibly active as they typed. Others could see the space filling, fostering more real-time awareness and social presence in  “Giving opportunities to initiate informal communication”.
+
+We also implemented a slight interaction delay, using the principles of slow technology, to encourage reflection and low effort participation. This created a more thoughtful pace, reducing the sense of performance and promoting mindful engagement.
+
 
 ### Iteration 3 (Final)
 
-Include outcomes from second standup here and link...
+Feedback showed confusion about where content began and ended, so we refined the visual layout. We explored different kinds of stacking arrangements before deciding on horizontal stacking structure, users can easily recognise the most recent contributions.
+
+We expanded the editor’s symbol set to support ASCII art, as we noticed contributions often contained emoticons. 
+We introduced borders to reinforce the awareness of individual presence - seeing an “empty box” implied someone nearby was writing, and making individual contributions clearer. 
+
+Participants at this stage understood the [intent](Ongoing-Design-Documentation#Final-Feedback)
 
 # Functional Prototype 
 
@@ -180,4 +180,4 @@ Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/Cre
 - UX design on Figma (font chose, wireframing design)
 - Survey on focus group
 - Initial research  
-- Future work - contextual 
+- Future work - contextual - Future work - contextual 
