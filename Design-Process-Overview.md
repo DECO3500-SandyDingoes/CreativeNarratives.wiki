@@ -60,12 +60,22 @@ From our findings we sketched different [concepts](Ongoing-Design-Documentation#
 
 We sketched out and the installation and editor
 
+<div style="display: flex; gap: 10px">
+  <img width="30%" src="img/designsketch_installation1.jpg">
+  <img width="30%" src="img/designsketch_installation2.jpg">
+  <img width="30%" src="img/designsketch_installation3.jpg">
+</div>
+<div style="display: flex; gap: 10px">
+<img align="left" width="50%" src="img/wireframe2.jpg">
+
 <img width="50%" src="img/storyboard2.jpg">
+</div>
 
 As a limitation of the space, we decided to not have anything [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) and opted of an online editor, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
 
 
 ## Evaluation and Iteration
+![Iteration 1 overview image](img/first_iteration.jpg)
 
 After implementing our initial designs we went through iterative cycles of evaluation, reflection, and redesign. Guided by theories of awareness, slow technology, and the [Design for Location Framework](https://designforlocation.org/).
 
@@ -76,17 +86,23 @@ Due to the nature of the site and the expensive technology installation required
 [1st evaluation](Ongoing-Design-Documentation#evaluation-1---spatial-context) on the prototype tested whether people would naturally stop and interact without being prompted. The installation was positioned in a transitory campus space, similar to our project’s spatial context.
 However, initial evaluations had [limited engagement](Ongoing-Design-Documentation#social-observations). 
 
+<div style="display: flex; gap: 10px">
+  <img width="40%" src="img/eval_site_liveris_lift.jpg">
+  <img width="40%" src="img/eval_GPS_people3.jpg">
+</div>
+
 Surrounding issues we encountered We were advised to do [2nd evaluation on a focus group](Ongoing-Design-Documentation#evaluation-2---focus-group). We observed emergent social behaviours such as people pointing out others’ contributions or asking each other what to add. We also had surveys on if it facilitated their sense of community. Which was mostly received positively, and people would come back and interact with it again. 
 This stage helped clarify that our system does support social computing focusing on *mutual awareness*.
 
 ## Iteration 2
-Trying to enhance “same-place same-time” interaction, we restructured the system’s [interaction flow](Ongoing-Design-Documentation#Improved-Implementation). Users first entered a PIN to “reserve” a space on the projection, which then became visibly active as they typed. Others could see the space filling, fostering more real-time awareness and social presence in  “Giving opportunities to initiate informal communication”.
+
+Trying to enhance “same-place same-time” interaction, we restructured the system’s [interaction flow](Ongoing-Design-Documentation#Improved-Implementation). Users first entered a PIN to “reserve” a space on the projection, which then became visibly active as they typed. Others could see the space filling, fostering more real-time awareness and social presence in  [“Giving opportunities to initiate informal communication”](https://dl.acm.org/doi/10.1145/142750.142769).
 
 We also implemented a slight interaction delay, using the principles of slow technology, to encourage reflection and low effort participation. This created a more thoughtful pace, reducing the sense of performance and promoting mindful engagement.
 
 ## Iteration 3 (Final)
 
-<img width="10%" src="img/stacking_ideas.png">
+<img width="100%" src="img/stacking_ideas.png">
 
 Feedback showed confusion about where content began and ended, so we refined the visual layout. We explored different kinds of stacking arrangements before deciding on horizontal stacking structure, users can easily recognise the most recent contributions.
 
