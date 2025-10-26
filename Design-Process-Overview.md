@@ -56,7 +56,7 @@ During our site visits we made [observations](Ongoing-Design-Documentation#Norma
 - Design for location framework
 - Existing solutions
 
-The Design for Location framework helps bring our attention to underconsidered aspects of the project. This helped us identity that we had established strong foundations, but lacked a clear vision for the actual experience. 
+The Design for Location framework helps bring our attention to under-considered aspects of the project. This helped us identity that we had established strong foundations, but lacked a clear vision for the actual experience. 
 
 - Evaluations
 - Probes
@@ -70,15 +70,7 @@ The Design for Location framework helps bring our attention to underconsidered a
 As a limitation of the space, we decided to not have anything [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) and opted ofr an online editor, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
 
 
-
-
-
-
-
 ## Evaluation and Iteration
-
-- Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. 
-- Mention any limitations and relevant theory.
 
 After implementing our initial designs we went through iterative cycles of evaluation, reflection, and redesign. Guided by theories of awareness, slow technology, and the [Design for Location Framework](https://designforlocation.org/).
 
@@ -138,46 +130,46 @@ Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/Cre
 **Divya**
 
 - Initial Research
-- Site visit, analysis
+- Site visit
 - Storyboarding
-- Ideation (Concept sketches, wireframing on Figma, Iterations through evaluation, prototyping)
+- Ideation (Concept sketches, wireframing, Iterations through evaluation, prototyping)
 - Usability testing - Focus group
 - All promotional material design 
-- Documentation (Justification of Design choices, Design Iterations, Design implication of research)
+- Documentation (Design choices, Design Iterations, Design implication of research)
 
 **Ee Thung**
 
 - Documenting weekly tasks and information from meetings + studios
 - Made evaluation survey(social) + conducting all evaluations
-- Documentation: ethical considerations, site observations, stand ups, evaluation and iterative design, linkage to frameworks
+- Documentation: ethical considerations, site observations, stand ups, evaluation and iterative design, linkage to frameworks, future work 
  - Research: Initial interview, initial research on problem space, initial research into technical tools, design implications from academic papers, existing projects - social art + existing
-- Promotional material: writing prompts, poster content, design, future work 
-- Formatting and migration of all WIKI content
+- Promotional material: writing prompts, poster content, finalising design and structure
+- Design process overview
+- Formatting and migration of wiki content
 - Jasper's rubber ducky :D 
 
 
 **Jasper** 
 
-- Facilitation of articulation work by organising meetings, outlining goals, and documenting task allocations. 
-- Researched design implications for user-centred digital public art and location specific design.
+- Teamwork facilitation (organising meetings, outlining goals, and documenting task allocations.) 
+- Research design implications digital public art and location specific design.
 - Multiple site visits and video capture for simulator.
 - Hardware setup and configuration for evaluations and tradeshow.
-- Implementation of installation software (projection output renderer, simulator render, and all supporting logic / API calls). 
-- Implementation of backend API with endpoints for content authoring and connection code management.
-- Creation and configuration of relational database for storing post content, and key-value store for persistence of API key and active connection code.
-- Re-implementation of editor web application (connection logic with real-time editing, software keyboard, and custom text rendering, etc).
-- Domain purchase and DNS configuration.
-- Repository readme and contributed to wiki pages content and formatting.
-- Tradeshow poster content writing (focused on design iterations outline)
+- Implementation of installation software.
+- Implementation of backend API.
+- Re-implementation of editor web application.
+- Configuration of relational database for post content, and key-value store for persistence of API key and connection codes.
+- Repository readme, wiki content and formatting, design process overview.
+- Tradeshow poster design iteration content.
 
 **Mariana**  
 
 - Cultural Probes
 - User interviews
 - Poster drafts 
-- Evaluation survey design for focus group 
+- Evaluation survey 
 - Sketches 
-- UX design on Figma (font chose, wireframing design)
+- UX design on Figma (font chose, wireframing)
 - Survey on focus group
 - Initial research  
-- Future work - contextual - Future work - contextual 
+- Future work - contextual
