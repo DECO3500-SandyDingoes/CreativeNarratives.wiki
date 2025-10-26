@@ -97,25 +97,29 @@ As a limitation of the space, we decided to not have anything [tangible](Ongoing
 ## Evaluation and Iteration
 ![Iteration 1 overview image](img/first_iteration.jpg)
 
-After implementing our initial designs to a working prototype we went through iterative cycles of evaluation, reflection, and redesign. Guided by theories of awareness, slow technology, and the [Design for Location Framework](https://designforlocation.org/).
+*First prototype iteration*
 
-Due to the nature of the site and the expensive technology installation required, we were unable to conduct a real-world evaluation on site. Instead, we adapted the prototype to work on standard commodity projectors and conducted focus-group based evaluation sessions in multiple simulated contexts. 
+After implementing the initial design as a functional prototype, we went through an iterative cycle of evaluation, reflection, and redesign. Each iteration was guided by user values and theories of awareness, slow technology, and the [Design for Location Framework](https://designforlocation.org/).
+
+Due to the nature of the site and the expensive technology installation required, we were unable to conduct a full-scale evaluation at the site. Instead, we adapted the prototype to work on commodity projectors and conducted focus-group evaluation sessions in multiple simulated contexts. 
 
 ## Iteration 1 
 
-[1st evaluation](Ongoing-Design-Documentation#evaluation-1---spatial-context) on the prototype tested whether people would naturally stop and interact without being prompted. The installation was positioned in a transitory campus space, similar to our project’s spatial context.
-However, initial evaluations had [limited engagement](Ongoing-Design-Documentation#social-observations). 
+The [1st evaluation](Ongoing-Design-Documentation#evaluation-1---spatial-context) of the prototype tested whether people would naturally stop and interact without being prompted. The installation was positioned in a transitory campus space, similar to our project’s spatial context.
 
 <div style="display: flex; gap: 10px">
-  <img width="40%" src="img/eval_site_liveris_lift.jpg">
+  <img width="40%" src="img/eval_site_liveris_lift_2.jpeg">
 </div>
 
-Surrounding issues we encountered We were advised to do [2nd evaluation on a focus group](Ongoing-Design-Documentation#evaluation-2---focus-group). We observed emergent social behaviours such as people pointing out others’ contributions or asking each other what to add. We also had surveys on if it facilitated their sense of community. Which was mostly received positively, and people would come back and interact with it again. 
+During this evaluation, there was [limited engagement](Ongoing-Design-Documentation#social-observations), which resulted in standup feedback that the [2nd evaluation use a focus group](Ongoing-Design-Documentation#evaluation-2---focus-group) and that we experiment with making experience more invitational. 
+
+We did observe emergent social behaviour: such as people pointing out others’ contributions, or asking each other what to add. We also had collected survey responses focusing on if people thought the installaton could increase sense of community. The findings suggest that the installaton was received positively, and that people would come back and interact with it again. 
+
 This stage helped clarify that our system does support social computing focusing on *mutual awareness*.
 
 ## Iteration 2
 
-Trying to enhance “same-place same-time” interaction, we restructured the system’s [interaction flow](Ongoing-Design-Documentation#Improved-Implementation). Users first entered a PIN to “reserve” a space on the projection, which then became visibly active as they typed. Others could see the space filling, fostering more real-time awareness and social presence in  [“Giving opportunities to initiate informal communication”](https://dl.acm.org/doi/10.1145/142750.142769).
+Trying to enhance “same-place same-time” interaction, we restructured the system’s [interaction flow](Ongoing-Design-Documentation#Improved-Implementation). Users now enter the connection code to “reserve” a space on the projection, which then becomes visible and updates as they typed. Others could see the space filling, fostering more real-time awareness and social presence in  [“Giving opportunities to initiate informal communication”](https://dl.acm.org/doi/10.1145/142750.142769).
 
 We also implemented a slight interaction delay, using the principles of slow technology, to encourage reflection and low effort participation. This created a more thoughtful pace, reducing the sense of performance and promoting mindful engagement.
 
@@ -125,12 +129,13 @@ We also implemented a slight interaction delay, using the principles of slow tec
 
 ## Iteration 3 (Final)
 
-Feedback showed confusion about where content began and ended, so we refined the visual layout. We explored different kinds of stacking arrangements before deciding on horizontal stacking structure, users can easily recognise the most recent contributions.
+Feedback showed confusion about boundaries of content (i.e., where posts start and finish), so we focused on refining visual layout. We explored different arrangements and visual styles for content, resulting in borders being added to text, with slight positioning variation. We also settled on a simple ordered stacking of content, with new contributions at the top/left, so users can easily recognise the most recent contributions.
 
-We expanded the editor’s symbol set to support ASCII art, as we noticed contributions often contained emoticons. 
-We introduced borders to reinforce the awareness of individual presence - seeing an “empty box” implied someone nearby was writing, and making individual contributions clearer. 
+We also extended the editor keyboard to support symbols as we noticed contributions often contained emoticons. This supports the emergent use of ASCII art for enhanced expression. 
 
-Participants at this stage understood the [intent](Ongoing-Design-Documentation#Final-Feedback)
+A stylistic choice was made to show empty boxes when people have connected, but not yet written anything, as this supports awareness that someone is nearby and considering contributing.
+
+Participants at this stage understood the [intent](Ongoing-Design-Documentation#Final-Feedback) of the installation, where they related it back to a noticeboard or socialmedia feed.
 
 # Functional Prototype 
 
@@ -141,10 +146,9 @@ limitation of the space, don't have anything tangible [tangible](Ongoing-Design-
 
 ![Final iteration overview image](img/final_iteration.jpg)
 
-A short simulator demo of the working prototype (https://youtu.be/xY7Q2rK5SBU)
+A short simulated demo of the working prototype (https://youtu.be/xY7Q2rK5SBU)
 
 [![UNDER.PLACE YouTube Demo Video](https://img.youtube.com/vi/xY7Q2rK5SBU/0.jpg)](https://www.youtube.com/watch?v=xY7Q2rK5SBU)
-
 
 The live editor interface can be viewed at https://under.place, but is not very useful without being in context.
 
@@ -155,6 +159,9 @@ Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/Cre
 **Adithya** 
 
 - Coding prototype (first iteration of React based mobile interface)
+- Research on similar design concepts
+- Initial design and setup for first iteration webapp (including adding features for colours and fonts, user pin verification interface)
+- Organising User testing sessions and finding participants
 
 **Divya**
 
