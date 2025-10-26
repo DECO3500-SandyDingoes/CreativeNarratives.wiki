@@ -8,7 +8,7 @@ The poster outlines our problem space, concept and design iterations.
 
 **Prompt Cards**
 
-The prompt cards helped people with finding topics to post about during evaluations and the tradeshow.
+The prompt cards helped people with finding topics to post about during evaluations and tradeshow.
 
 <div style="display: flex;">
   <img width="50%" src="img/tradeshow_promo.jpeg">
@@ -16,9 +16,6 @@ The prompt cards helped people with finding topics to post about during evaluati
 </div>
 
 # Problem Space and Project Overview 
-
-what is the problem/opportunity space and how did you address it?
-
 **Problem Space** 
 
 People often struggle to connect with their local community, especially when they first move to an area. Staying informed often requires actively seeking and joining specific social media groups. These requirements can exclude people visiting the area, people with limited digital literacy, and people who don't use social media platforms. 
@@ -43,14 +40,28 @@ We reviewed a range of [academic studies](Ongoing-Design-Documentation#academic-
 
 We also looked at [existing solutions](Ongoing-Design-Documentation#Research-into-Existing-Solutions) and [social art projects](Ongoing-Design-Documentation#Research-into-Existing-Projects---Social-Art) to draw inspiration for our project, what were the constraints and how it facilitated in connecting communities. 
 
+<div style="display: flex; gap: 10px">
+<img align="right" width="30%" src="img/BIDWall2.png">
+
+<img width="30%" src="img/lampost1.png">
+<img align="right" width="40%" src="img/pulse_city.png">
+</div>
+
+
 We explored [multiple sites](Ongoing-Design-Documentation#Sites) and chose [Norman Creek Pathway, under Ekibin Park overpass](Ongoing-Design-Documentation#chosen-context---ekibin-park-overpass) as we had access to the area and people
 To establish values around community awareness and narrative we conducted an [initial interview](Ongoing-Design-Documentation#initial-domain-social-art) early in the project, followed by 3 [onsite interviews](Ongoing-Design-Documentation#interviews) once we had selected a location.
 
-During our site visits we made [observations](Ongoing-Design-Documentation#Norman-Creek-Observations) about the activities of the people in the space and how they interacted with the environment.  
+During our site visits, we made [observations](Ongoing-Design-Documentation#Norman-Creek-Observations) about how people used the space and interacted with the environment. From these visits, we identified several potential areas for our project and eventually chose the [Ekibin Park overpass](Ongoing-Design-Documentation#chosen-context---ekibin-park-overpass) as our focus.
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px">
+  <img src="img/site_observation1.jpg">
+  <img src="img/site_observation3.jpg">
+</div>
 
 The Design for Location framework helped bring our attention to under-considered aspects of the project. This included helping us to identity that while we had established strong foundations, we lacked a clear vision for the actual experience. Applying the framework we [established core aspects of the experience.](Ongoing-Design-Documentation#framework-design-for-location)
 
 We deployed [cultural probes](Ongoing-Design-Documentation#cultural-probes) to test the foundational assumption that people would be intrested in interaction with others via collaborate public art pieces.
+<img src="img/probes_setup.png">
 
 ## Ideation
 
@@ -61,14 +72,23 @@ From our findings we sketched different [concepts](Ongoing-Design-Documentation#
 We sketched out and the installation and editor
 
 <div style="display: flex; gap: 10px">
-  <img width="30%" src="img/designsketch_installation1.jpg">
-  <img width="30%" src="img/designsketch_installation2.jpg">
-  <img width="30%" src="img/designsketch_installation3.jpg">
-</div>
-<div style="display: flex; gap: 10px">
-<img align="left" width="50%" src="img/wireframe2.jpg">
-
+  <img width="25%" src="img/designsketch_installation1.jpg">
+  <img width="25%" src="img/designsketch_installation3.jpg">
 <img width="50%" src="img/storyboard2.jpg">
+</div>
+
+<div style="display: flex; gap: 10px">
+<img align="left" width="40%" src="img/wireframe2.jpg">
+  <img width="60%" src="img/design_mobile.png">
+
+
+</div>
+
+From here we solidified our [direction](Ongoing-Design-Documentation#core-idea) We initially decided to use a QR code (as shown in storyboard) that changed every 5 minutes so that interaction was only possible while physically in the space, but later changed this to a PIN-based system.
+
+<div style="display: flex; gap: 10px">
+    <img width="40%" src="img/final-concept-sketch.jpeg">
+  <img width="60%" src="img/design_mobile2.png">
 </div>
 
 As a limitation of the space, we decided to not have anything [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) and opted of an online editor, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
@@ -77,7 +97,7 @@ As a limitation of the space, we decided to not have anything [tangible](Ongoing
 ## Evaluation and Iteration
 ![Iteration 1 overview image](img/first_iteration.jpg)
 
-After implementing our initial designs we went through iterative cycles of evaluation, reflection, and redesign. Guided by theories of awareness, slow technology, and the [Design for Location Framework](https://designforlocation.org/).
+After implementing our initial designs to a working prototype we went through iterative cycles of evaluation, reflection, and redesign. Guided by theories of awareness, slow technology, and the [Design for Location Framework](https://designforlocation.org/).
 
 Due to the nature of the site and the expensive technology installation required, we were unable to conduct a real-world evaluation on site. Instead, we adapted the prototype to work on standard commodity projectors and conducted focus-group based evaluation sessions in multiple simulated contexts. 
 
@@ -88,7 +108,6 @@ However, initial evaluations had [limited engagement](Ongoing-Design-Documentati
 
 <div style="display: flex; gap: 10px">
   <img width="40%" src="img/eval_site_liveris_lift.jpg">
-  <img width="40%" src="img/eval_GPS_people3.jpg">
 </div>
 
 Surrounding issues we encountered We were advised to do [2nd evaluation on a focus group](Ongoing-Design-Documentation#evaluation-2---focus-group). We observed emergent social behaviours such as people pointing out others’ contributions or asking each other what to add. We also had surveys on if it facilitated their sense of community. Which was mostly received positively, and people would come back and interact with it again. 
@@ -100,9 +119,11 @@ Trying to enhance “same-place same-time” interaction, we restructured the sy
 
 We also implemented a slight interaction delay, using the principles of slow technology, to encourage reflection and low effort participation. This created a more thoughtful pace, reducing the sense of performance and promoting mindful engagement.
 
-## Iteration 3 (Final)
+  <img width="40%" src="img/eval_GPS_people3.jpg">
+  <img width="40%" src="img/eval_GPS_people2.jpg">
 
-<img width="100%" src="img/stacking_ideas.png">
+
+## Iteration 3 (Final)
 
 Feedback showed confusion about where content began and ended, so we refined the visual layout. We explored different kinds of stacking arrangements before deciding on horizontal stacking structure, users can easily recognise the most recent contributions.
 

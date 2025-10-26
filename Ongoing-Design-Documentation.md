@@ -414,7 +414,7 @@ Originally, a QR code was planned for access, but this shifted to a PIN system. 
 
 <div style="display: flex; gap: 10px">
 
-  <img align="left" width="30%" src="img/spotify_customiser.jpg">
+  <img align="left" width="10%" src="img/spotify_customiser.jpg">
 For the digital component, we drew inspiration from playlist cover customization features. This was due to its simple and functional design that allows users to make multiple additions to their design without it becoming overwhelming, while remaining easy to use for any user. We adopted this as the main idea for how we wanted our interface to look.
 </div>
 
@@ -484,10 +484,10 @@ The **editor** is built with React with one area backed by a text model which wa
 
 The webapp was kept minimal with a “Done” button at the top, a text box editor in the middle and a toolbar for colours and fonts which moved according to the position of the keyboard. Fonts were shown in a horizontal scroll row to reference editing apps, along with the colour’s palette. The PIN modal was a clean overlay with four inputs and showed an error message if the wrong pin was submitted.
 
-Supports same-place same-time and same place different time
-
+Supports both same-place same-time and same place different time
 
 ### Evaluation 1 - Spatial Context 
+  <img align="right"  width="20%" src="img/eval_site_liveris_lift.jpg">
 This evaluation was conducted in a space similar to where and when our project concept would be situated, an area people mostly commute through. The focus was on **passive observation**: Would people interact without being prompted? Would it spark conversation? Would it cause any disturbance?
 
 **Place**: Andrew Liveris common level 2 outdoor area, projected onto the wall above the lift. 
@@ -539,8 +539,8 @@ This evaluation focused on observing emergent behaviour — putting a focus grou
 - Some participants discussed their contributions in real-time, asking friends what they had added or getting suggestions on what to write.
 
 <div style="display: flex; gap: 10px">
-  <img width="40%" src="img/eval_site_liveris_lift.jpg">
-  <img width="40%" src="img/eval_GPS_people3.jpg">
+  <img width="50%" src="img/eval_GPS_people2.jpg">
+  <img width="50%" src="img/eval_GPS_people3.jpg">
 </div>
 
 ### Improved Implementation
@@ -564,7 +564,7 @@ The editor implementation was reworked due to persistent technical issues and th
 **PIN and URL**
 To make participation clearer and more inviting:
 - Added a stronger call to action: “**Contribute at** under.place **with code**: XXXX”.
-- Increased font size and added hatching to make the information stand out in the projection and be more legible from a distance.
+- We explored on how we could make the call to action clearer, to gain more engagement without us prompting. We had different ideas on increasing size, using a different font, positioning, font width. In the end we slightly increased font size and added hatching to make the information stand out in the projection and be more legible from a distance.
 <img align="left" width="30%" src="img/hatching_idea.png">
 
 ## Iteration 2 
@@ -578,7 +578,7 @@ Use real-time activity representation to provide feedback and to support awarene
 
 We explored different ways of visualising contributions, particularly how new messages stack and accumulate over time.
 Initial concepts included vertical stacking and word cloud layouts, aiming to make the projection feel more dynamic and visually engaging.
-<img width="10%" src="img/stacking_ideas.png">
+<img width="80%" src="img/stacking_ideas.png">
 
 ### Improvements Implemented
 We ultimately decided to retain a **horizontal stacking layout** (top to bottom) to preserve clarity and consistency. This approach aligns with the principle that “the most recent thing should be what is seen,” reducing ambiguity and supporting a clearer mental model for contributors - users can easily identify where new content appears and understand the temporal order of messages.
