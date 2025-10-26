@@ -255,7 +255,7 @@ Mobile phone - something tangible might be spray painted or abused, it’s a lim
 **NODE: SITE -** The experience is integrated into active transit way under a highway overpass.  
 
 ### Concept Sketches of Installation 
-
+After our site visit, it became easier to visualize the concept we wanted to create. During class, we worked on different perspectives that each team member had regarding how to best execute the project. We conducted a brainstorming session and created various sketches to help us decide on the optimal approach and determine our final deliverable.
 
 <div style="display: flex; gap: 10px">
   <img width="30%" src="img/designsketch_installation1.jpg">
@@ -263,18 +263,54 @@ Mobile phone - something tangible might be spray painted or abused, it’s a lim
   <img width="30%" src="img/designsketch_installation3.jpg">
 </div>
 
-Went through different iterations of what we could potentially do 
 
-Using this idea
+#### Core idea 
+
+Display popular and new words at the front, with older contributions moving toward the back, creating a timeline of what the community is currently engaged in.
+Originally, a QR code was planned for access, but this shifted to a PIN system. Since QR codes can’t be projected effectively, the PIN offers a practical alternative. It also gives people more autonomy, allowing them to enter the URL manually if they prefer not to scan.
+
 
 > [!NOTE]  
 > Need to add final concept sketch here from Divya.
 
-### Concept Sketches of Editor
+#### Storyboard
+<div style="display: flex; gap: 10px">
+  <img width="50%" src="img/storyboard1.jpg">
+  <img width="50%" src="img/storyboard2.jpg">
+</div>
 
-- Sketched wireframes
-- Storyboard
-- Figma screens
+#### Inspiration
+
+<div style="display: flex; gap: 10px">
+
+<img align="left" width="30%" src="img/spotify_customiser.jpg">
+For the digital component, we drew inspiration from playlist cover customization features. This was due to its simple and functional design that allows users to make multiple additions to their design without it becoming overwhelming, while remaining easy to use for any user. We adopted this as the main idea for how we wanted our interface to look.
+</div>
+
+
+
+#### Sketched wireframes
+<div style="display: flex; gap: 10px">
+
+<img align="left" width="30%" src="img/wireframe1.jpg">
+<img align="left" width="30%" src="img/wireframe2.jpg">
+</div>
+
+
+#### Figma screens
+In the first design, we focused on the simplicity of options, ensuring it would be as easy as possible to understand and navigate.
+
+In the second iteration, we made changes based on internal review feedback regarding usability and user comfort.
+Changed some interactions to be more intuitive, easier for mobile users to interact with. 
+
+<div style="display: flex; gap: 10px">
+  <img width="40%" src="img/design_mobile.png">
+  <img width="40%" src="img/design_mobile2.png">
+  <img width="10%" src="img/design_mobile3.png">
+  <img width="10%" src="img/figma_flow.png">
+
+</div>
+
 #### Selecting Fonts 
  matching style of space, laser projector limitation
 
