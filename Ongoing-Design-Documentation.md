@@ -416,6 +416,9 @@ Use real-time activity representation to provide feedback and to support awarene
 ### Feedback 
 - Participants included basic text emoticons to express themselves but were restricted by limited character set.
 ### Potential Changes
+
+<img width="10%" src="img/stacking_ideas.png">
+
 ### Improvements Implemented
 
 ## Final Iteration    
