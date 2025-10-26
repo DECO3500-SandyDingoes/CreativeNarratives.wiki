@@ -170,11 +170,12 @@ Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/Cre
 
 - Documenting weekly tasks and information from meetings + studios
 - Made evaluation survey(social) + conducting all evaluations
+- Ideation on iterative improvements
 - Documentation: ethical considerations, site observations, stand ups, evaluation and iterative design, linkage to frameworks, future work 
- - Research: Initial interview, initial research on problem space, initial research into technical tools, design implications from academic papers, existing projects - social art + existing
+  - Research: Initial interview, research and writing on problem space, initial research into technical tools, design implications from academic papers, existing projects - social art + existing
 - Promotional material: writing prompts, poster content, finalising design and structure
 - Design process overview
-- Formatting and migration of wiki content
+- Formatting and migration of wiki content + images
 - Jasper's rubber ducky :D 
 
 
