@@ -1,27 +1,19 @@
 # Promotional Material
 
+**Tradeshow Poster**
+
+The poster outlines our problem space, concept and design iterations.
+
 ![conference poster](img/Poster.png)
-![promotional whiteboard](img/tradeshow_promo.jpeg)
 
+**Prompt Cards**
 
-![promotional prompt cards](img/promptcard.png)
-![tradeshow evaluation projection](img/prototype_eval_tradeshow.jpg)
+The prompt cards helped people with finding topics to post about during evaluations and the tradeshow.
 
-
-# Functional Prototype 
-
-Side-by-side view of prototype interfaces:
-
-![Final iteration overview image](img/final_iteration.jpg)
-
-A short simulator demo of the working prototype (https://youtu.be/xY7Q2rK5SBU)
-
-[![UNDER.PLACE YouTube Demo Video](https://img.youtube.com/vi/xY7Q2rK5SBU/0.jpg)](https://www.youtube.com/watch?v=xY7Q2rK5SBU)
-
-
-The live editor interface can be viewed at https://under.place, but is not very useful without being in context.
-
-Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/CreativeNarratives/blob/main/README.md#build-instructions) in the readme for how to build and deploy both the editor and installation software.
+<div style="display: flex;">
+  <img width="50%" src="img/tradeshow_promo.jpeg">
+  <img width="50%" src="img/promptcard.png">
+</div>
 
 # Problem Space and Project Overview 
 
@@ -95,32 +87,72 @@ Implications...
 
 Include outcomes from second standup here and link...
 
-## Future Work
+# Functional Prototype 
+
+Side-by-side view of prototype interfaces:
+
+![Final iteration overview image](img/final_iteration.jpg)
+
+A short simulator demo of the working prototype (https://youtu.be/xY7Q2rK5SBU)
+
+[![UNDER.PLACE YouTube Demo Video](https://img.youtube.com/vi/xY7Q2rK5SBU/0.jpg)](https://www.youtube.com/watch?v=xY7Q2rK5SBU)
 
 
-# Team Contributions Overview.
+The live editor interface can be viewed at https://under.place, but is not very useful without being in context.
+
+Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/CreativeNarratives/blob/main/README.md#build-instructions) in the readme for how to build and deploy both the editor and installation software.
+
+
+# Future Work
+
+# Team Contributions Overview
 
 **Adithya** 
 
-- Coding prototype (first iteration of mobile interface)
+- Coding prototype (first iteration of React based mobile interface)
 
 **Divya**
 
-- Design of all promotional material
-- Prototype design: wireframes, concept sketches,  
+- Initial Research
+- Site visit, analysis
+- Storyboarding
+- Ideation (Concept sketches, wireframing on Figma, Iterations through evaluation, prototyping)
+- Usability testing - Focus group
+- All promotional material design 
+- Documentation (Justification of Design choices, Design Iterations, Design implication of research)
 
 **Ee Thung**
 
-- Ethical considerations
-- Promotional material: writing prompts, poster content, design
-- Documentation: ethical considerations, inspiration research
+- Evaluation survey
+- Documentation: ethical considerations, site observations, stand ups, evaluation and iteration, linkage to frameworks
+ - Research: Initial interview, initial research + values & challenges, design implications from academic papers, existing projects - social art
+- Promotional material: writing prompts, poster content, design, future work 
+- Formatting and migration of all WIKI content
+- Jasper's rubber ducky :D 
+
 
 **Jasper** 
 
-- Coding prototype (installation, mobile interface & evaluation)
-- Poster content
+- Facilitation of articulation work by organising meetings, outlining goals, and documenting task allocations. 
+- Researched design implications for user-centred digital public art and location specific design.
+- Multiple site visits and video capture for simulator.
+- Hardware setup and configuration for evaluations and tradeshow.
+- Implementation of installation software (projection output renderer, simulator render, and all supporting logic / API calls). 
+- Implementation of backend API with endpoints for content authoring and connection code management.
+- Creation and configuration of relational database for storing post content, and key-value store for persistence of API key and active connection code.
+- Re-implementation of editor web application (connection logic with real-time editing, software keyboard, and custom text rendering, etc).
+- Domain purchase and DNS configuration.
+- Repository readme and contributed to wiki pages content and formatting.
+- Tradeshow poster content writing (focused on design iterations outline)
 
 **Mariana**  
 
-- Interviews
-- Cultural probes 
+- Cultural Probes
+- User interviews
+- Poster drafts 
+- Evaluation survey design for focus group 
+- Sketches 
+- UX design on Figma (font chose, wireframing design)
+- Survey on focus group
+- Initial research  
+- Future work - contextual 
