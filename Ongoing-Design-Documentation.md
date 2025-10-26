@@ -258,7 +258,6 @@ We had a miro board to brainstorm and sketch different ways we can connect commu
 
 <img src="img/Vision Board - Frame 1.jpg">
 
-use presentation ideas 
 ## Concept 1 
 Installing a projected or physical display-based story wall in a liminal community space. People passing by can add new words and decorate existing words to contribute to the narrative and expression. The resulting narrative stream evolves over time, reflecting the shared identity and collective voice of the area.
 
@@ -303,8 +302,9 @@ The site is a large greenspace that looks onto an overpass for the pacific motor
 We chose the space beneath the bridge as our focus area, beside the drainage channel. The underside is an active graffiti spot, and some people occasionally cut through to view the artwork. It’s only a slight detour from the main path, so it won’t interrupt traffic or [displace graffiti artists](Ethical-Considerations#graffiti-culture). The location stays visible enough to invite discovery while letting visitors choose their level of engagement.
 
 ## Cultural Probes 
-It was decided that as part of the research process, a series of probes would be deployed at the location. These would be installed for a certain period. The goal was to test whether users interacted with advertisements in their surroundings.
-Three different probes were designed to be very simple and quick, requiring minimal effort from users. The following probes were selected:
+
+We conducted user testing on the site with the intention is to evaluate the existence of interaction inside the community. We distribute these probes in different areas of the park where high people flow. Three different probes were designed to be very simple and quick, requiring minimal effort from users.
+he following probes were selected:
 1. A binary choice between option A or B
 2. An open-ended question for users to answer
 3. A QR code linked to a survey for user feedback
@@ -313,7 +313,8 @@ Three different probes were designed to be very simple and quick, requiring mini
   <img src="img/probes_pics.png">
   <img src="img/probes_setup.png">
 
-Location
+**Location**
+
 The most common points with people flow around the area were selected. This was for us to achieve more people, in addition to the fact that each point is in a location where it can be a different type of user. The points were:
 2 in the Street Art wall Ekibin park south 
 1 at the bus stop Greenslopes stop 
@@ -321,7 +322,15 @@ The most common points with people flow around the area were selected. This was 
 1 in Playground area in Ridge St and Barnsdale Pl
 
 ### Results
+
 After a week, we did receive response for all the probes of the area. This helps us to support our hypothesis that there is an intention of interaction between potential users. Even when it is a simple test and without any specific reason, people do get to stop, observe and respond to what was asked. This makes us understand that if we implement our project, users would interact with it.
+
+Found 3 main values from participants:
+*New residents* to the area value **connection and belonging**. They hope to build relationships and engage in local activities. They found it difficult to meet others in the neighbourhood. After a month, they still hadn’t met anyone in the neighbourhood and neighbours were never home. 
+
+*Long-term residents* value **community interaction and continuity**. They appreciate the positive changes in the area but feel a sense of disconnection as people become more absorbed in their devices and less engaged with one another, on walks doesn't encounter anyone that even says a "good day".
+
+*Families* value **safety, independence, and creative expression**. Parents want to support their children’s freedom to explore while ensuring a safe environment, recognising the potential to channel youth creativity through positive, community-driven art rather than vandalism.
 
 ## Interviews 
 
@@ -609,7 +618,11 @@ Expanding the mobile editor to support non-Latin scripts, symbols, and diverse i
 To include people without phones or internet access, tangible interfaces could be explored. This might involve a small interactive pad or projection-sensitive panel on the ground that mirrors the digital editor, allowing direct physical input. Alternatively, exploring and incorporating a [sensory experience](#concept-2) like voice input via a public microphone—could make the installation more accessible.
 
 ## Other Contextual Use of the Project
-This project has significant potential in crowded places with constant foot traffic. Additionally, as a light-based project, it has strong potential for nighttime activities and venues.Crowded places where people gather and can interact with it:
-- Nightlife/Entertainment Districts (Fortitude Valley/CBD area): Could be installed on Brunswick Street, where users and businesses could promote themselves.
-- Local Festivals: Annual events such as Brisbane Festival, Night Noodle Markets, or Night at the Park have great potential for this installation, given its interactive nature and broad appeal.
-- Outdoor Concert/Sports Event Venues (Suncorp Stadium): Major brands could use it as a type of activation during events.
+
+This project lends itself to a wide range of public, high-traffic environments, particularly where people already gather and linger. Its light-based, interactive format makes it naturally suited for evening or low-light settings, where projection is most visible and the atmosphere encourages people to interact with one another and creating a more lively environement.
+
+- Nightlife/Entertainment Districts (Fortitude Valley/CBD area): Could be installed on Brunswick Street, where users and businesses could participate prmoting themselves — projecting event updates, specials, or creative promotion
+
+- Local Festivals: Annual events such as Brisbane Festival, Night Noodle Markets, or Night at the Park offer an ideal setting for temporary installation, given its interactive nature and broad appeal.
+
+- Outdoor Concert/Sports Event Venues (Suncorp Stadium): Major brands could use the system  for brand activations or fan engagement.
