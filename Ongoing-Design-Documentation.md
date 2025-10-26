@@ -45,7 +45,7 @@ We took inspiration and developed design implications from a range academic stud
 
 ## Academic Studies
 
-Jiang, X., Wu, Q., Jia, Q. et al. Research on the influential elements of user-centred digital art design for public space. Sci Rep 15, 15252 (2025). https://doi.org/10.1038/s41598-025-99821-z  
+### Research on the influential elements of user-centred digital art design for public space.
 
 >With the support of digital technology, users can interact with artworks in real—time and even manipulate and transform the works. This interactivity greatly enhances users’ sense of participation and immersion, making them part of the artistic creation process. 
 
@@ -65,7 +65,9 @@ We will need to carefully consider how the installation fits into the space with
 
 Ensuring the lowest possible barrier for interacting with the installation will be critical to driving participation. We will need to ensure streamlined interactions that get users interacting quickly and easily. Ease of interaction and engagement is more important than aesthetic elements alone. 
 
-Szubielska, M., Imbir, K. & Szymańska, A. The influence of the physical context and knowledge of artworks on the aesthetic experience of interactive installations. Curr Psychol 40, 3702–3715 (2021). https://doi.org/10.1007/s12144-019-00322-w  
+*Jiang, X., Wu, Q., Jia, Q. et al. Research on the influential elements of user-centred digital art design for public space. Sci Rep 15, 15252 (2025). https://doi.org/10.1038/s41598-025-99821-z*
+
+### The influence of the physical context and knowledge of artworks on the aesthetic experience of interactive installations
 
 >Participants who viewed installations in the gallery, compared to the viewers in the classroom context, preferred the exhibition more 
 
@@ -74,6 +76,84 @@ The context in which installation art is viewed influences the enjoyment of the 
 >Participants who knew the titles and descriptions of the installations preferred the exhibition more than those who knew only the original titles and those who saw the exhibition in a control condition; this is consistent with the results of research on the impact of contextual information on the aesthetic appreciation of paintings (Swami 2013). 
 
 Providing titles and descriptions not only increased the intelligibility of works but also increases the appreciation of works. A design implication here could be that, by providing a description of our installation, users will likely have increased appreciation of it, as they will be more likely to understand the intent of the installation, and thus be able to make a judgement about how it fits their values. 
+
+*Szubielska, M., Imbir, K. & Szymańska, A. The influence of the physical context and knowledge of artworks on the aesthetic experience of interactive installations. Curr Psychol 40, 3702–3715 (2021). https://doi.org/10.1007/s12144-019-00322-w*
+
+### Public spaces as common good: the role of creative communities and collaborative networks
+
+>This action of (re)shaping public space underlines its value as a common good, meaning that all the members of a community can make use of it. It is defined as an inseparable unity of social and spatial elements. As a countercheck to this observation, we find that, when the sense of community and empowerment is lost, the frail essence of this kind of good is no longer recognized and it becomes continuously subject to acts of violence.
+
+>[…]the attention shifts from the individual “user” to the “community” as the new subject of interest for a design that is more aware of current social dynamics” (Meroni, 2008). 
+ 
+>“there is a deep, lasting and identity-building sense of enjoymen and satisfaction in “taking care” of people/things/places and in “putting effort” into doing things.
+
+>Subjective well-being is related to a belief in interpersonal relationships: by helping each other, a community of support and strength has the capacity to bring people together around an idea, to get people moving, to get together to resolve a problem.
+
+>Manzini talks about platforms for actions, enabling people to express themselves and bring their own capabilities into play in creating the solutions for their own lives, becoming part of the answer rather than part of the problem.
+
+>Value is co-created with and defined by the user,
+
+>Public space is traditionally a common, defined as a collectively owned resource.
+
+>Public space is therefore both a social, political, and physical space “where things get done and where people have a sense of belonging and have an element of control over their lives
+
+>Public space, in the times of social economy, promotes the values and the missions shared by the local community, fostering a sense of identity and belonging:[…]
+
+>Public places are the accessible fields of opportunity and interaction, where people can meet to share experiences and visions, where they can try-out new paths to solve their own problems and improve the quality of life. 
+
+>Suddenly public space starts to lose its valuable status of common good, becoming either a no man’s land, a place of fear, crime and degradation or the domain of building speculation.
+
+>Over the decades, the ability to reshape urban space to new needs has always been an effective way to promote an attitude of care and maintenance rather than one-shot consumption.
+
+>However, we often forget that creativity is not an exclusive domain of artists and innovation and is not exclusively technological.
+
+>These cases present public space as an inseparable unity of meaning and spatial context, and of social and technical conditions, breaking the conventional boundary between private and public goods. Social innovation and public activism systematically transfer behaviors and purposes between the two realms of the household and the State.
+
+*Meroni, A., & Trapani, P. A. O. L. A. (2011). Public spaces as common good: the role of creative communities and collaborative networks. In Proceedings: Shanghai Young Creators For Better City & Better Life (pp. 386-392). School of Art and Design, Aalto University Helsinki. https://re.public.polimi.it/handle/11311/686100*
+
+### Rethinking public space: other public spaces: community, hybrid collaborative art practices and urban reactivation
+
+>Such spaces can be transformed into spaces of collaboration, spaces in which individuals and groups meet and perhaps discover hidden potentials and values of not only space itself, but also of their own situated knowledge and differences.” 
+
+>Tactics that render those aims and actions apparently ‘harmless’, dragging more and more people and groups into the collaboration and knitting of a more and more complex net of relationships and connections that, begin wtih everyday life events and issues and build up to the most essential and genuine ‘matters of concern’2, to end up unexpectedly challenging the most rigid structures and institutions of power.” 
+
+>the alternative and final version approved keeps on locating the new facility in the same piece of non-urban land and promotes the transformation of the historic core into a sort of tourist attraction, ‘producing the city’ on the basis of its ‘touristically productive’ potential, indifferent to everyday spaces and needs.” 
+
+>Instead, the artist’s proposal tries to revitalize the place and give it back to its users, or at least provide them with an opportunity to recognize it that could later lead to its reappropriation, recovery or revitalization.” 
+
+>It is a space that is again attractive and alive. A space that the community is willing to inhabit again. A space in which interaction can happen again… once neglected public space, an artistic performance, a discussion and a conversation are all happening at the same time.” 
+
+>The unexpected, beyond the reach and scope of the artist and her intervention, is built spontaneously through the ‘sharing’ processes generated in the community thanks to the relationship established between the community, the space and the artist.” 
+
+>[…]It is an example of collaboration and collective work around the idea of recovering ‘memories’ deposited into urban spaces, into pieces of public space, into those little ‘urban artifacts’ that rather than an institutionalized heritage tag are in much more urgent need of an updated use, that is, of everyday life.” 
+
+Our project is not only intended to be a technological innovation in the neighbourhood, but a general means of communication between neighbours, a way to open conversations and be able to give a sense of belonging to something that had been lost. To recover not only a place and re-signify, but also to recreate connections without having to "log in" or "be accepted in the group". To be able to return to the basics and simplify the way of communicating between neighbours. 
+
+*Altés Arlandis, A., & Serra, M. (2010). Rethinking public space: other public spaces: community, hybrid collaborative art practices and urban reactivation. https://www.diva-portal.org/smash/record.jsf?pid=diva2:652136*
+
+### Playful Digital Interventions in Placemaking
+
+Chen et al. (2024) explore how Playful Digital Interventions in Placemaking (PDIPS) reshapes how people perceive and engage with urban spaces by embedding play and narrative into the built environment. Their research highlights that digital play is not simply an “extra” layer of engagement, but a force that strengthens people’s sense of belonging and ownership in public spaces. This perspective aligns with our project’s goal of engaging into emotional and social connection through collective storytelling. It reminded me that play is not opposed to seriousness it’s a form of public participation that can turn ordinary spaces into shared experiences. 
+
+For our community-based installation, the paper suggests that designers should intentionally use play to reinforce identity and community bonds rather than focusing purely on entertainment. Another valuable takeaway is the discussion on the benefits and risks of digital play. While playful systems can promote inclusiveness and civic engagement, they also risk surveillance, addiction, and over-commercialisation. 
+
+How it informs our design - This paper directly informs how we approach the tone and structure of participation within our narrative installation. Inspired by Chen et al.’s framing of play as civic engagement, our design uses light, sound, and movement not for entertainment, but to create belonging and connection. The research also reminded us to remain critically aware of ethics ensuring that our use of playful technology reinforces empathy rather than distraction. 
+
+*Kuangfan Chen, Mirko Guaralda, Jeremy Kerr, Selen Turkay,
+Playful digital interventions in placemaking: Constructing a typology for playable digital interventions in public spaces (PDIPS),
+Technological Forecasting and Social Change, Volume 207, 2024. https://doi.org/10.1016/j.techfore.2024.123623.*
+
+### Many Makings
+
+This paper encouraged us to approach our installation as an evolving process rather than a polished artefact. We plan to design the narrative projection to remain open and responsive allowing participants to move between roles of storyteller, observer, and collaborator. The idea of “many makings” reinforces our commitment to co-creation, reminding us that unfinished work can hold powerful meaning when shared collectively. It also inspires us to incorporate open-ended prompts, giving users interpretive freedom and agency to shape the narrative over time through their actions.
+
+*John Bowers, Simon Bowen, and Tim Shaw. 2016. Many Makings: Entangling Publics, Participation and Things in a Complex Collaborative Context. In Proceedings of the 2016 ACM Conference on Designing Interactive Systems (DIS '16). Association for Computing Machinery, New York, NY, USA, 1246–1257. https://doi.org/10.1145/2901790.2901883*
+
+### The elements of user experience: user-centered design for the Web
+
+From the paper we see the that the user's willingness to participate in digital public art is caused due to public space and digital art features with elements such as scale and accessibility. The paper emphasizes real‑time interactivity meaning the users can interact with artworks in real time and even manipulate and transform the works as a reason for participation and immersion, underscoring the value of visible feedback that makes contributions feel valued. Design implications for the narrative wall include right sizing projection and placement to fit the site’s scale and approach paths, while maximizing accessibility, providing real time interaction and visuals of the inputs and encoding temporality so newer posts surface while older one's drift to the background. 
+
+*Mary Deaton. 2003. The elements of user experience: user-centered design for the Web. interactions 10, 5 (September + October 2003), 49–51. https://doi.org/10.1145/889692.889709*
 
 
 ## Research into Existing Projects - Social Art 
