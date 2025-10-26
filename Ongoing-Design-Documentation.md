@@ -1,5 +1,3 @@
-The design should be guided by https://designforlocation.org/framework.html
-
 # Initial Domain: Social Art 
 
 Digital social art that supports shared narrative in public spaces.
@@ -487,7 +485,7 @@ The **editor** is built with React with one area backed by a text model which wa
 
 The webapp was kept minimal with a “Done” button at the top, a text box editor in the middle and a toolbar for colours and fonts which moved according to the position of the keyboard. Fonts were shown in a horizontal scroll row to reference editing apps, along with the colour’s palette. The PIN modal was a clean overlay with four inputs and showed an error message if the wrong pin was submitted.
 
-Supports same-place same-time, same place different time
+Supports same-place same-time and same place different time
 
 
 ### Evaluation 1 - Spatial Context 
