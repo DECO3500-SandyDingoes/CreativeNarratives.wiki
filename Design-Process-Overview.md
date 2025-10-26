@@ -10,9 +10,10 @@ Side-by-side view of prototype interfaces:
 
 ![Final iteration overview image](img/final_iteration.jpg)
 
-A short simulator demo of the working prototype:
+A short simulator demo of the working prototype (https://youtu.be/xY7Q2rK5SBU)
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xY7Q2rK5SBU?si=Tlm6Izmvqsh_u2SA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[![UNDER.PLACE YouTube Demo Video](https://img.youtube.com/vi/xY7Q2rK5SBU/0.jpg)](https://www.youtube.com/watch?v=xY7Q2rK5SBU)
+
 
 The live editor interface can be viewed at https://under.place, but is not very useful without being in context.
 
