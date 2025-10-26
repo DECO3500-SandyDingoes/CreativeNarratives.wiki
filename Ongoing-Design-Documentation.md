@@ -217,6 +217,9 @@ We chose the space beneath the bridge as our focus area, beside the drainage cha
 
 The concept we settled on is an interactive art installation, [**UNDER.PLACE**](https://under.place/), that aims to facilitate sharing of ideas, events, news and general happenings in the local area. It does so by providing a medium for people to contribute and view narrations of local experiences and happenings. This supports the creation of a shared narrative within the local community, with the intention of increasing connection and engagement with the community.
 
+The work enables both *same-place same-time*, and *same-place different-time* interactions, allowing people to connect with others who are currently present or those who have passed through before them. It fosters genuine community connection and presence, supporting meaningful interaction in the local community, beyond traditional social media platform norms. 
+
+
 # The Prototype 
 
 ## Design Implications
@@ -365,6 +368,9 @@ Looking at emergent behaviour and
 ![Iteration 1 overview image](img/first_iteration.jpg)
 System to support authoring and sharing of short stories using projected text stylised for the specific context. Authoring is done using a simple mobile phone interface. Stories are collated and displayed based on popularity of topic.
 
+Same-place same-time, same place different time
+
+
 ### Evaluation 1 - Spatial Context 
 This evaluation was conducted in a space similar to where and when our project concept would be situated, an area people mostly commute through. The focus was on **passive observation**: Would people interact without being prompted? Would it spark conversation? Would it cause any disturbance?
 
@@ -407,6 +413,8 @@ This evaluation focused on observing emergent behaviour — putting a focus grou
 - Issues with the complexity and interaction flow of the mobile authoring interface, resulting in accidental and mistyped text.
 >Need to resolve editor interface bugs causing phantom text and misedits in user created content. need to be improved and simplified
 
+- Surveys and interviews of people were generally well recieved, people were interested into coming back to see what other people wrote than contributing themselves. 
+
 #### Social Observations
 - One passerby outside the focus group stopped to interact with the installation.
 
@@ -414,27 +422,58 @@ This evaluation focused on observing emergent behaviour — putting a focus grou
 
 - Some participants discussed their contributions in real-time, asking friends what they had added or getting suggesitons on what to write.
 
-## Iteration 2 
-Use real-time activity representation to provide feedback and to support awareness. Invert interaction flow for connection then authoring. Reduce scope of editing features for mobile authoring interface. 
-
 ### Improved Implemetation
+Focus on awareness features including real-time activity representation for text editing.
+
+We changed the **flow of interation**. Users would first enter the PIN, a space is then reserved for them on the projection, and their text begins updating live as they type. This introduces mutual [awareness](https://doi.org/10.1023/A:1021272909573) - people nearby can see others actively contributing, notice when edits are happening, and become aware of shared presence in the same space. This encourages more same-place, same-time interactions as the CSCW principle of [“Giving opportunities to initiate informal communication”](https://dl.acm.org/doi/10.1145/142750.142769), where visibility of small actions (like typing or editing) can spark spontaneous conversations or forms of connection. 
+
+The system intentionally incorporates slight latency between the editor and the projection. Rather than instantaneous feedback, the small delay slows down the interaction, encouraging reflection and patience - qualities central to [slow technology](https://doi.org/10.1007/PL00000019). By pacing the feedback, participants focus less on performance and more on presence, engagement, and the shared process of writing together.
+
+Installation
+- Added padding to left side as the projection seems to cut some text off 
+- Grid-based layout so its clearer to see where the space was reserved
+- Cursor to show someone is actively contributing
+
+Editor
+The editor implementation was reworked due to persistent technical issues and the shift in interaction flow.
+- Converted to a grid-based layout to simplify text manipulation and alignment.
+- Custom keyboard - updated text customisation to use selectable colour and font options, replacing the previous highlight-and-change method.
+- Added a save mechanism - users must click “Save” to make their post persist. If they leave the page for more than 10 seconds, the system discards unsaved content.
+
+PIN and URL
+To make participation clearer and more inviting:
+- Added a stronger call to action: “**Contribute at** under.place **with code**: XXXX”.
+- Increased font size and added hatching to make the information stand out in the projection and be more legible from a distance.
+<img align="left" width="30%" src="img/hatching_idea.png">
+
+
+## Iteration 2 
+Use real-time activity representation to provide feedback and to support awareness. Inverted interaction flow for connection then authoring. Reduce scope of editing features for mobile authoring interface. 
+
 ### Feedback 
+- Confusion around structure of content, unsure where content begins and ends.
 - Participants included basic text emoticons to express themselves but were restricted by limited character set.
+
 ### Potential Changes
 
+We explored different ways of visualising contributions, particularly how new messages stack and accumulate over time.
+Initial concepts included vertical stacking and word cloud layouts, aiming to make the projection feel more dynamic and visually engaging.
 <img width="10%" src="img/stacking_ideas.png">
 
 ### Improvements Implemented
+We ultimately decided to retain a **horizontal stacking layout** (top to bottom) to preserve clarity and consistency. This approach aligns with the principle that “the most recent thing should be what is seen,” reducing ambiguity and supporting a clearer mental model for contributors - users can easily identify where new content appears and understand the temporal order of messages.
+
+To enhance awareness and presence, we added borders around each contribution. This visual separation makes it easier to distinguish individual posts and recognise when a section is empty, signalling that another person nearby may be about to contribute.
+
+Using the blank spaces on the keyboard we introduced symbols to, supporting more playful expression and emotional nuance while encouraging users to treat the installation as a creative, open-ended medium rather than a purely functional tool.
 
 ## Final Iteration    
-
+Introduce visual separation and variation for posts. Increase the range of supported characters and text arrangements.
+Added borders and placement variation to section content. Increased support for ASCII symbols and added grid text alignment for increased character layout control to support dynamic content use cases.
 ![Final iteration overview image](img/final_iteration.jpg)
 
-### Final Prototype 
-### Feedback 
-### Potential Changes
-
-
+### Final Feedback 
+- People generally understood the intent "looks like papers you would stick on a notice board" and how to interact and suggested they would revisit to see how content changes over time. Extended symbol support and text layouts were used to depict emoticons and simple graphics.
 
 # Future Work 
 ## Dynamic Message Layout
