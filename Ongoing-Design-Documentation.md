@@ -292,9 +292,6 @@ Overall, the site works as a dynamic corridor with small pockets of casual obser
 
 
 
-
-
-
 ### Chosen Context - Ekibin Park Overpass 
 <img width="50%" src="img/site_chosen_aerial.png">
 
@@ -420,15 +417,15 @@ Originally, a QR code was planned for access, but this shifted to a PIN system. 
 
 <div style="display: flex; gap: 10px">
 
-<img align="left" width="30%" src="img/spotify_customiser.jpg">
+  <img align="left" width="30%" src="img/spotify_customiser.jpg">
 For the digital component, we drew inspiration from playlist cover customization features. This was due to its simple and functional design that allows users to make multiple additions to their design without it becoming overwhelming, while remaining easy to use for any user. We adopted this as the main idea for how we wanted our interface to look.
 </div>
 
 ### Sketched wireframes
 <div style="display: flex; gap: 10px">
 
-<img align="left" width="30%" src="img/wireframe1.jpg">
-<img align="left" width="30%" src="img/wireframe2.jpg">
+  <img align="left" width="30%" src="img/wireframe1.jpg">
+  <img align="left" width="30%" src="img/wireframe2.jpg">
 </div>
 
 ### Figma screens
@@ -446,10 +443,9 @@ Changed some interactions to be more intuitive, easier for mobile users to inter
 </div>
 
 ### Selecting Fonts 
- matching style of space, laser projector limitation
 We selected fonts based on 2 criteria: 
-- As the projection is outdoors we needed ensuring that it matches the style with the space and graffiti, and 
-
+- As the projection is outdoors we would use a laser projector so it remains visible. This meant text would only have outlines and no fill, so we chose text that would still be visually appealing with just outlines. 
+- Had to ensure it matches the style with the space - the graffiti style around it.
 
 # Week 9 Standup
 At this stage, we had completed our research and built the main prototype based on our initial design, and were beginning to plan the evaluation phase.
@@ -457,14 +453,10 @@ At this stage, we had completed our research and built the main prototype based 
 The feedback noted that there were no major concerns, our progress and next steps were clear. It was good to see that there was an evaluation plan, should start with testing and selecting the projector - as we now have access to the physical computing workshop - to identify any limitations for the evaluation. 
 We were also advised to start moving project materials to the GitHub Wiki and to ensure that the API key is private.
 
-
-
-
 # Evaluation and Iterative Design 
 Here we evaluate how well the system supports the creation of a shared narrative within a community. Due complexity and feasibility issues with installing a full-scale prototype at the site, we instead build a simulator and evaluation specific version of the prototype.
 The evaluation version of the prototype will be temporarily installed at the UQ St. Lucia campus, outside of the Liveris building, during evening hours where there will be increased foot traffic.
 We will be looking at how effectively the system captures the attention of people passing by and how well it supports them sharing a short story about their day.
-
 
 We evaluated using multiple methods, through passive observation and actively through some interviews and getting people engage
 Looking at emergent behaviour and 
@@ -556,23 +548,22 @@ We changed the **flow of interation**. Users would first enter the PIN, a space 
 
 The system intentionally incorporates slight latency between the editor and the projection. Rather than instantaneous feedback, the small delay slows down the interaction, encouraging reflection and patience - qualities central to [slow technology](https://doi.org/10.1007/PL00000019). By pacing the feedback, participants focus less on performance and more on presence, engagement, and the shared process of writing together.
 
-Installation
+**Installation**
 - Added padding to left side as the projection seems to cut some text off 
 - Grid-based layout so its clearer to see where the space was reserved
 - Cursor to show someone is actively contributing
 
-Editor
+**Editor**
 The editor implementation was reworked due to persistent technical issues and the shift in interaction flow.
 - Converted to a grid-based layout to simplify text manipulation and alignment.
 - Custom keyboard - updated text customisation to use selectable colour and font options, replacing the previous highlight-and-change method.
 - Added a save mechanism - users must click “Save” to make their post persist. If they leave the page for more than 10 seconds, the system discards unsaved content.
 
-PIN and URL
+**PIN and URL**
 To make participation clearer and more inviting:
 - Added a stronger call to action: “**Contribute at** under.place **with code**: XXXX”.
 - Increased font size and added hatching to make the information stand out in the projection and be more legible from a distance.
 <img align="left" width="30%" src="img/hatching_idea.png">
-
 
 ## Iteration 2 
 Use real-time activity representation to provide feedback and to support awareness. Inverted interaction flow for connection then authoring. Reduce scope of editing features for mobile authoring interface. 
