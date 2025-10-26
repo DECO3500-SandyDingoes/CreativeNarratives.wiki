@@ -492,7 +492,11 @@ Looking at emergent behaviour and
 ![Iteration 1 overview image](img/first_iteration.jpg)
 System to support authoring and sharing of short stories using projected text stylised for the specific context. Authoring is done using a simple mobile phone interface. Stories are collated and displayed based on popularity of topic.
 
-Same-place same-time, same place different time
+The **editor** is built with React with one area backed by a text model which was an array. Edits were fully implemented along with the option to let users copy and paste into the webapp. Four fonts were chosen and implemented along with a few colours to allow styling. After the user was done adding text they had to click on “Done” which opened a 4-digit PIN modal this was to validate the user was at the site, after this the post would appear on the installation.
+
+The webapp was kept minimal with a “Done” button at the top, a text box editor in the middle and a toolbar for colours and fonts which moved according to the position of the keyboard. Fonts were shown in a horizontal scroll row to reference editing apps, along with the colour’s palette. The PIN modal was a clean overlay with four inputs and showed an error message if the wrong pin was submitted.
+
+Supports same-place same-time, same place different time
 
 
 ### Evaluation 1 - Spatial Context 
