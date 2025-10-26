@@ -2,7 +2,7 @@ The design should be guided by https://designforlocation.org/framework.html
 
 # Initial Domain: Social Art 
 
-our starting domain social art 
+Digital social art that supports shared narrative in public spaces.
 
 # Initial Problem Space - Liminal Spaces
 Spatial context plays a fundamental role in shaping how people interact with their surroundings. Exploring unique qualities of a space: it’s history, users, physical and cultural context will help us create more meaningful interventions. ​
