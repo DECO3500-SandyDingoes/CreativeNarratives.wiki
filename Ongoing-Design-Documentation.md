@@ -603,7 +603,6 @@ Added borders and placement variation to section content. Increased support for 
 
 ### Final Feedback 
 - People generally understood the intent "looks like papers you would stick on a notice board" and how to interact and suggested they would revisit to see how content changes over time. Extended symbol support and text layouts were used to depict emoticons and simple graphics.
-
 # Future Work 
 ## Dynamic Message Layout
 Many participants preferred leaving short, spontaneous messages. Making the text boxes dynamic—able to stack, cluster, or fade based on message length and time—would allow more contributions to coexist without overwhelming the projection. This could help represent the rhythm of community activity and make the feed feel more alive and layered.
@@ -626,3 +625,9 @@ This project lends itself to a wide range of public, high-traffic environments, 
 - Local Festivals: Annual events such as Brisbane Festival, Night Noodle Markets, or Night at the Park offer an ideal setting for temporary installation, given its interactive nature and broad appeal.
 
 - Outdoor Concert/Sports Event Venues (Suncorp Stadium): Major brands could use the system  for brand activations or fan engagement.
+
+# Poster draft
+
+During the semester, we developed multiple designs with potential for our final poster. It needed to capture the essence of the project and clearly communicate our intended purpose. The designs evolved as we progressed, with each iteration better reflecting the personality we wanted to convey in the final image. Our goal was to create something both functional and representative of the work we had accomplished.
+     
+<img src="img/posterdraft.png">

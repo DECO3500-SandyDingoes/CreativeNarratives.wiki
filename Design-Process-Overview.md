@@ -6,6 +6,8 @@ The poster outlines our problem space, concept and design iterations.
 
 ![conference poster](img/Poster.png)
 
+[The poster design iterations can be found here](Ongoing-Design-Documentation#poster-draft)
+
 **Prompt Cards**
 
 The prompt cards helped people with finding topics to post about during evaluations and tradeshow.
@@ -210,3 +212,7 @@ Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/Cre
 - Survey on focus group
 - Initial research  
 - Future work - contextual
+
+---
+
+[AI Acknowledgement - AI tools were used for the first iteration of the editor prototype](AI-Acknowledgement)
