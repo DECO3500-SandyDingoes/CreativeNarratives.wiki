@@ -162,6 +162,11 @@ We settled on the Norman Creek Pathway, as it was a space we were more familiar 
 brainstorm different ways we can connect communities 
 sketching maybe paste miro board into here
 use presentation ideas 
+## Concept 1 
+Installing a projected or physical display-based story wall in a liminal community space. People passing by can add new words and decorate existing words to contribute to the narrative and expression. The resulting narrative stream evolves over time, reflecting the shared identity and collective voice of the area.
+
+## Concept 2
+Primarily auditory solution that leverages multiple microphones and speakers attached to buttons. Buttons are assigned to actions such as beginning to record a new story, or to select a story left by someone else to play back.
 
 
 # Site and People
@@ -432,6 +437,20 @@ Use real-time activity representation to provide feedback and to support awarene
 
 
 # Future Work 
+## Dynamic Message Layout
+Many participants preferred leaving short, spontaneous messages. Making the text boxes dynamic—able to stack, cluster, or fade based on message length and time—would allow more contributions to coexist without overwhelming the projection. This could help represent the rhythm of community activity and make the feed feel more alive and layered.
 
+## Context-Aware Curation Algorithm
+Implementing an algorithm that recognises recurring words or themes could allow the projection to highlight shared moments or topics (e.g., “great football game,” “storm last night”). This could create a living, community-driven “memory feed” that retains what people collectively care about in a given time or season.  This was a concept we initially planned to have but didnt implement due to time constraints. 
 
+## Multilingual and Inclusive Input
+Expanding the mobile editor to support non-Latin scripts, symbols, and diverse input methods would make the system more accessible across cultural groups. Integrating automatic configuration to match the user’s keyboard or device language could help remove technical barriers to participation, ensuring that linguistic diversity becomes part of the shared narrative.
 
+## Tangible and On-Site Interactions
+To include people without phones or internet access, tangible interfaces could be explored. This might involve a small interactive pad or projection-sensitive panel on the ground that mirrors the digital editor, allowing direct physical input. Alternatively, exploring and incorporating a [sensory experience](#concept-2) like voice input via a public microphone—could make the installation more accessible.
+
+## Other Contextual Use of the Project
+This project has significant potential in crowded places with constant foot traffic. Additionally, as a light-based project, it has strong potential for nighttime activities and venues.Crowded places where people gather and can interact with it:
+- Nightlife/Entertainment Districts (Fortitude Valley/CBD area): Could be installed on Brunswick Street, where users and businesses could promote themselves.
+- Local Festivals: Annual events such as Brisbane Festival, Night Noodle Markets, or Night at the Park have great potential for this installation, given its interactive nature and broad appeal.
+- Outdoor Concert/Sports Event Venues (Suncorp Stadium): Major brands could use it as a type of activation during events.
