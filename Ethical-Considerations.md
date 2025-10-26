@@ -1,4 +1,5 @@
 # Ethical Considerations
+We used [Ethical Disclaimer Canvas](https://www.ethicsfordesigners.com/ethical-disclaimer) and [Tarot Cards](https://www.artefactgroup.com/resources/the-tarot-cards-of-tech/) to help guide our questions and considerations in this project
 
 ## Privacy 
 People might post personal details (their own or someone else’s), sometimes even for legitimate reasons such as sharing a phone number to promote a business. Automated filters can flag phone numbers or certain keywords, which would require them to fill up a form. Adding an extra step making it harder to post private information. This means that if someone really wants to share something legitimate, they still can, but it adds friction for those acting carelessly or maliciously. Moderators can then make case-by-case decisions on what’s appropriate.
@@ -41,32 +42,30 @@ Introducing a high-cost laser projector could change how people interact with th
 ## Different languages
 The keyboard was designed to reduce ambiguity and make it easier to style the text, which meant we implemented our own keyboard that only supports the basic Latin alphabet (ABC and some symbols). Since we can’t currently support right-to-left scripts, other character sets, or different text sizes, but the system could be contextualised for different locations. While it simplifies input this excludes minorities in the area who write in other scripts or languages. For future directions, this could be simplified and improved so it automatically adjusts based on the user’s configured keyboard, or by changing how text is stylised. This would ensure that all languages and users are supported in the area.
 
+## WE DO NOT TAKE RESPONSIBILITY FOR...
+*Which situations are outside the ethical scope of the project? Why?*
+*Which might be someone else’s responsibility?*
 
+How it may be used.
 
-# Using Tarot Cards
+Our aim is to provide the community with a shared space, a medium they can shape and use in their own way. Once the projection is installed, its content and evolution are guided by the community itself. As discussed in [misinformation](#content-misinformation-and-discomfort) and [political netrality](#political-neutrality-and-control), we cannot and should not police what people write or project, as doing so would silence community expression and go against the intent of the work.
 
-# Ethical Disclaimer canvas 
-## THE CURRENT SITUATION IS...
+Just like graffiti walls or social media platforms, people will use this space however they see fit. We do not take responsibility for how the community chooses to engage with it — whether it becomes a space for local art, casual conversation, advertising, or even ASCII art. These outcomes reflect the diversity of the people who use it, and that autonomy is central to the project’s purpose.
 
-## THE STAKEHOLDERS ARE...
-
-## OUR DESIGN INTENTIONS ARE...
-- What do you want to change in the current situation? Why?
-
-
-## UNETHICAL SITUATIONS WITH OUR DESIGN...
-- What dark, wrong or weird situations can you come up with? What would be really wrong?
-- What happens when it is used over a longer period of time?
-- What if it is used by the ‘wrong’ people? Or shared by different people?
-- What if it is used in a different context? Or for a different purpose? Or combined with other technology?
-- Who can access it? What happens if people hack it?
+There are currently no content filters, though options for moderation have been outlined in [privacy](#privacy). However, if the projection becomes a persistent source of harmful activity (including hate speech, threats, or targeted harassment) we reserve the right to intervene. In such cases, we may remove specific posts or, if necessary, take the projection down entirely.
 
 
 ## WE TAKE RESPONSIBILITY FOR... 
-- Which situations fall within the ethical scope of the project? Why?
+*Which situations fall within the ethical scope of the project? Why?*
 
-## WE DO NOT TAKE RESPONSIBILITY FOR...
-- Which situations are outside the ethical scope of the project? Why?
-- Which might be someone else’s responsibility?
+Although the content is community-led, we still hold responsibility for how the project functions and the impact it creates. If the projection starts to cause harm - socially, physically, or environmentally - we would intervene.
 
+For instance, if it becomes a safety hazard for [traffic](#road-safety) or negatively affects the [enviroment](#wildlife-and-night-use) , we would assess the situation and take steps to mitigate it. If the issue couldn’t be resolved safely or responsibly, we would take the projection down.
 
+Beyond responding to harm, we also take responsibility for proactively monitoring how the projection is received. This includes checking in with local [grafiti artist](#graffiti-culture) and community members through interviews or surveys, and being transparent about any decisions to change or remove it. If the installation is seen as replacing or diminishing existing creative spaces, we would adjust or remove it after open discussion with the community.
+
+We also recognise that our current prototype is not fully accessible. It currently excludes [non-Latin scripts](#different-languages), and requires both a phone and internet connection to participate. We take responsibility for this limitation and will keep accessibility in mind for future iterations - potentially expanding it through tangible interactions as outlined in [Future works](Ongoing-Design-Documentation#future-work).
+
+That said, there will always be groups outside the scope of what this system can include - for example, people who are blind, or those without digital access altogether. While we can’t accommodate every possible mode of participation, we acknowledge these exclusions openly and work toward reducing them where possible, rather than ignoring them.
+
+Finally, we view this project as co-owned rather than imposed. Maintaining an open dialogue with the community allows it to evolve in ways that support creativity, inclusion, and local identity. If over time it’s found to be doing the opposite, dividing or excluding, then it’s our responsibility to reassess, change direction and remove the installation all together.
