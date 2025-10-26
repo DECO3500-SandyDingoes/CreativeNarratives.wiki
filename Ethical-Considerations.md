@@ -48,7 +48,7 @@ The keyboard was designed to reduce ambiguity and make it easier to style the te
 
 How it may be used.
 
-Our aim is to provide the community with a shared space, a medium they can shape and use in their own way. Once the projection is installed, its content and evolution are guided by the community itself. As discussed in [misinformation](#content-misinformation-and-discomfort) and [political netrality](#political-neutrality-and-control), we cannot and should not police what people write or project, as doing so would silence community expression and go against the intent of the work.
+Our aim is to provide the community with a shared space, a medium they can shape and use in their own way. Once the projection is installed, its content and evolution are guided by the community itself. As discussed in [misinformation](#content-misinformation-and-discomfort) and [political neutrality](#political-neutrality-and-control), we cannot and should not police what people write or project, as doing so would silence community expression and go against the intent of the work.
 
 Just like graffiti walls or social media platforms, people will use this space however they see fit. We do not take responsibility for how the community chooses to engage with it — whether it becomes a space for local art, casual conversation, advertising, or even ASCII art. These outcomes reflect the diversity of the people who use it, and that autonomy is central to the project’s purpose.
 
@@ -62,7 +62,7 @@ Although the content is community-led, we still hold responsibility for how the 
 
 For instance, if it becomes a safety hazard for [traffic](#road-safety) or negatively affects the [enviroment](#wildlife-and-night-use) , we would assess the situation and take steps to mitigate it. If the issue couldn’t be resolved safely or responsibly, we would take the projection down.
 
-Beyond responding to harm, we also take responsibility for proactively monitoring how the projection is received. This includes checking in with local [grafiti artist](#graffiti-culture) and community members through interviews or surveys, and being transparent about any decisions to change or remove it. If the installation is seen as replacing or diminishing existing creative spaces, we would adjust or remove it after open discussion with the community.
+Beyond responding to harm, we also take responsibility for proactively monitoring how the projection is received. This includes checking in with local [grafiti artists](#graffiti-culture) and community members through interviews or surveys, and being transparent about any decisions to change or remove it. If the installation is seen as replacing or diminishing existing creative spaces, we would adjust or remove it after open discussion with the community.
 
 We also recognise that our current prototype is not fully accessible. It currently excludes [non-Latin scripts](#different-languages), and requires both a phone and internet connection to participate. We take responsibility for this limitation and will keep accessibility in mind for future iterations - potentially expanding it through tangible interactions as outlined in [Future works](Ongoing-Design-Documentation#future-work).
 
