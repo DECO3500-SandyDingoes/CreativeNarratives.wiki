@@ -1,8 +1,12 @@
 # Promotional Material
 
 ![conference poster](img/Poster.png)
+![promotional whiteboard](img/tradeshow_promo.jpeg)
 
-![promotional prompt cards](img/prompt_card.png)
+
+![promotional prompt cards](img/promptcard.png)
+![tradeshow evaluation projection](img/prototype_eval_tradeshow.jpg)
+
 
 # Functional Prototype 
 
@@ -21,7 +25,8 @@ Please see the [Build Instructions](https://github.com/DECO3500-SandyDingoes/Cre
 
 # Problem Space and Project Overview 
 
-- what is the problem/opportunity space and how did you address it?
+what is the problem/opportunity space and how did you address it?
+
 People experience a disconnect with their local communities. Staying informed often requires actively seeking and joining specific social media groups. These requirements can exclude people visiting the area, people with limited digital literacy, and people who don't use social media platforms. 
 
 Traditional tools like community noticeboards limit authors and are limited based on material availability and environmental factors. Across cities, marginalised zones have become lost opportunities for connection and community engagement.
@@ -35,6 +40,11 @@ The work enables both same-place same-time, and same-place different-time intera
 
 - Process: how did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. 
 - Mention any limitations and relevant theory.
+
+
+
+talk about awareness and participants engage with what's being projected[](Ongoing-Design-Documentation#social-observations)
+limitation of the space, don't have anything tangible [tangible](Ongoing-Design-Documentation#the-interface-for-authoring-editor-system) so editor system is online, however [future work](Ongoing-Design-Documentation#tangible-and-on-site-interactions) could expand to having a tangible interface on site
 
 
 
