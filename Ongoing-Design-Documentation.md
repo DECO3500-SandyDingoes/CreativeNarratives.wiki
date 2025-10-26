@@ -406,8 +406,7 @@ Display popular and new words at the front, with older contributions moving towa
 Originally, a QR code was planned for access, but this shifted to a PIN system. Since QR codes can’t be projected effectively, the PIN offers a practical alternative. It also gives people more autonomy, allowing them to enter the URL manually if they prefer not to scan.
 
 
-> [!NOTE]  
-> Need to add final concept sketch here from Divya.
+![Concept mockup](img/final-concept-sketch.jpeg)
 
 #### Storyboard
 <div style="display: flex; gap: 10px">
